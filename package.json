@@ -1,0 +1,20 @@
+{
+  "name": "nx-latest-test",
+  "version": "0.0.0",
+  "private": true,
+  "devDependencies": {
+    "@nx/react": "22.7.1",
+    "@nx/workspace": "22.7.1",
+    "nx": "22.7.1",
+    "@nx/storybook": "22.7.1",
+    "@nx/webpack": "22.7.1",
+    "@nx/plugin": "22.7.1",
+    "@nx/node": "22.7.1",
+    "@nx/next": "22.7.1",
+    "@nx/js": "22.7.1"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
