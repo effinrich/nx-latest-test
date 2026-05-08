@@ -12,3 +12,6 @@ storybook-static
 .nx/cache
 .nx/workspace-data
 .nx/self-healing
+
+# Cursor IDE hook state (machine-specific)
+.cursor/hooks/state/
