@@ -1,16 +1,16 @@
-[08:32:06.528] [INFO] storybook v10.3.6
-[08:32:07.472] [DEBUG] Getting package.json info for D:/documents-from-c/GitHub/nx-latest-test/package.json...
-[08:32:10.086] [INFO] Starting...
-[08:32:10.507] [DEBUG] Starting preview..
-[08:32:10.545] [INFO] Addon-docs: using MDX3
-[08:32:10.620] [INFO] Using implicit CSS loaders
-[08:32:11.132] [INFO] Using SWC as compiler
-[08:32:11.665] [INFO] Using default Webpack5 setup
-[08:32:12.857] [DEBUG] Using tsconfig paths for react-docgen
-[08:32:18.924] [WARN] export 'Chart' (imported as 'Chart') was not found in './chart' (possible exports: AreaChart, BarChart, CHART_COLORS, ChartContainer, ChartTooltip, LineChart)
-[08:32:18.926] [ERROR] Failed to build the preview
-[08:32:18.927] [WARN] Force closed preview build
-[08:32:18.928] [ERROR] [38;2;241;97;97mSB_BUILDER-WEBPACK5_0003 (WebpackCompilationError): There were problems when compiling your code with Webpack.
+[09:22:15.672] [INFO] storybook v10.3.6
+[09:22:16.642] [DEBUG] Getting package.json info for D:/documents-from-c/GitHub/nx-latest-test/package.json...
+[09:22:19.317] [INFO] Starting...
+[09:22:19.787] [DEBUG] Starting preview..
+[09:22:19.831] [INFO] Addon-docs: using MDX3
+[09:22:19.914] [INFO] Using implicit CSS loaders
+[09:22:20.446] [INFO] Using SWC as compiler
+[09:22:20.985] [INFO] Using default Webpack5 setup
+[09:22:22.205] [DEBUG] Using tsconfig paths for react-docgen
+[09:22:28.344] [WARN] export 'Chart' (imported as 'Chart') was not found in './chart' (possible exports: AreaChart, BarChart, CHART_COLORS, ChartContainer, ChartTooltip, LineChart)
+[09:22:28.346] [ERROR] Failed to build the preview
+[09:22:28.347] [WARN] Force closed preview build
+[09:22:28.348] [ERROR] [38;2;241;97;97mSB_BUILDER-WEBPACK5_0003 (WebpackCompilationError): There were problems when compiling your code with Webpack.
 Run Storybook with --debug-webpack for more information.[39m
     at starter (file:///D:/documents-from-c/GitHub/nx-latest-test/node_modules/.pnpm/@storybook+builder-webpack5_4967daa819fceb4b2638c4e21aa5e37f/node_modules/@storybook/builder-webpack5/dist/index.js:799:11)
     at starter.next (<anonymous>)
@@ -22,5 +22,5 @@ Run Storybook with --debug-webpack for more information.[39m
     at async withTelemetry (file:///D:/documents-from-c/GitHub/nx-latest-test/node_modules/.pnpm/storybook@10.3.6_@testing-l_46f87318b8addb70d67553905b8bfdd9/node_modules/storybook/dist/_node-chunks/chunk-UYONHJJP.js:225:12)
     at async dev (file:///D:/documents-from-c/GitHub/nx-latest-test/node_modules/.pnpm/storybook@10.3.6_@testing-l_46f87318b8addb70d67553905b8bfdd9/node_modules/storybook/dist/bin/core.js:2736:3)
     at async _Command.<anonymous> (file:///D:/documents-from-c/GitHub/nx-latest-test/node_modules/.pnpm/storybook@10.3.6_@testing-l_46f87318b8addb70d67553905b8bfdd9/node_modules/storybook/dist/bin/core.js:2806:92)
-[08:32:18.930] [WARN] Broken build, fix the error above.
+[09:22:28.349] [WARN] Broken build, fix the error above.
 You may need to refresh the browser.

@@ -19504,16 +19504,6 @@
       },
       {
         "source": "ui",
-        "target": "npm:@storybook/react",
-        "type": "static"
-      },
-      {
-        "source": "ui",
-        "target": "npm:storybook",
-        "type": "static"
-      },
-      {
-        "source": "ui",
         "target": "npm:vitest",
         "type": "static"
       },
@@ -19539,7 +19529,17 @@
       },
       {
         "source": "ui",
+        "target": "npm:lucide-react",
+        "type": "static"
+      },
+      {
+        "source": "ui",
         "target": "npm:@radix-ui/react-slot",
+        "type": "static"
+      },
+      {
+        "source": "ui",
+        "target": "npm:@storybook/react-vite",
         "type": "static"
       },
       {
@@ -19554,7 +19554,12 @@
       },
       {
         "source": "ui",
-        "target": "npm:lucide-react",
+        "target": "npm:@storybook/react",
+        "type": "static"
+      },
+      {
+        "source": "ui",
+        "target": "npm:storybook",
         "type": "static"
       },
       {
@@ -46453,5 +46458,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1778243455224
+  "computedAt": 1778263187925
 }

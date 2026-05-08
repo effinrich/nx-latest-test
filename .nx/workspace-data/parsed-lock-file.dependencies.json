@@ -7595,67 +7595,67 @@
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:@rollup/pluginutils",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:@storybook/builder-vite",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:@storybook/react",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:empathic",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:magic-string",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:react",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:react-docgen@8.0.3",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:react-dom",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:resolve@1.22.12",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:storybook",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:tsconfig-paths",
     "type": "static"
   },
   {
-    "source": "npm:@storybook/react-vite",
+    "source": "npm:@storybook/ui",
     "target": "npm:vite",
     "type": "static"
   },

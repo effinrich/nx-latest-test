@@ -24,7 +24,7 @@
 
 ## Learned User Preferences
 
-- When Storybook mirrors the Next.js dashboard, import framework types from `@storybook/nextjs` (e.g. `Meta`, `StoryObj`, `Preview`) rather than `@storybook/react-vite` unless the library is intentionally Vite-only.
+- When Storybook mirrors the Next.js dashboard, import framework types from `@storybook/nextjs` (e.g. `Meta`, `StoryObj`, `Preview`) rather than `@storybook/nextjs` unless the library is intentionally Vite-only.
 
 ## Learned Workspace Facts
 

@@ -68,152 +68,28 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": "dist/libs/ui/lib/button.d.ts",
-        "hash": "6730999639229860716"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/JEST.md",
-        "hash": "17388362190464741914"
-      },
-      {
-        "file": "dist/libs/ui/server.d.ts",
-        "hash": "14606234414453478302"
-      },
-      {
-        "file": ".github/workflows/ci.yml",
-        "hash": "13721736943148416021"
-      },
-      {
-        "file": ".opencode/agents/ci-monitor-subagent.md",
-        "hash": "15590325861656077491"
-      },
-      {
-        "file": "dist/libs/ui/lib/chart.d.ts",
-        "hash": "10010810920540860969"
-      },
-      {
-        "file": ".cursor/hooks/state/continual-learning-index.json",
-        "hash": "8113478381169413066"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "7905537697796598757"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": "opencode.json",
-        "hash": "16592868722877903603"
-      },
-      {
-        "file": ".agents/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/SKILL.md",
-        "hash": "8925268942706372174"
-      },
-      {
-        "file": ".agents/skills/nx-run-tasks/SKILL.md",
-        "hash": "6310165843200780094"
-      },
-      {
-        "file": "dist/libs/ui/README.md",
-        "hash": "12971312433074001572"
-      },
-      {
-        "file": ".opencode/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/scripts/ci-poll-decide.mjs",
-        "hash": "9697801980134089087"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
+        "file": "dist/libs/ui/lib/card.d.ts",
+        "hash": "4601968657269787249"
       },
       {
         "file": "dist/libs/ui/server.js",
         "hash": "3680249328265575835"
       },
       {
-        "file": "package.json",
-        "hash": "13474317333512161221"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/references/fix-flows.md",
-        "hash": "10043923144049437139"
-      },
-      {
-        "file": ".cursor/agents/ci-monitor-subagent.md",
-        "hash": "2785423232351903332"
-      },
-      {
-        "file": ".github/skills/nx-import/references/ESLINT.md",
-        "hash": "13530282936503679323"
-      },
-      {
-        "file": ".github/skills/nx-import/references/GRADLE.md",
-        "hash": "3571850575232446918"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/ESLINT.md",
-        "hash": "13530282936503679323"
-      },
-      {
-        "file": ".agents/skills/nx-plugins/SKILL.md",
-        "hash": "17761452540263218782"
-      },
-      {
-        "file": ".vscode/extensions.json",
-        "hash": "10066300031063478629"
-      },
-      {
-        "file": ".cursor/hooks/state/continual-learning.json",
-        "hash": "9953029703618737096"
-      },
-      {
-        "file": ".github/skills/nx-run-tasks/SKILL.md",
-        "hash": "6310165843200780094"
-      },
-      {
-        "file": ".prettierrc",
-        "hash": "7801070921189977069"
-      },
-      {
-        "file": "CLAUDE.md",
-        "hash": "3693179293707062853"
-      },
-      {
-        "file": "dist/libs/ui/lib/label.d.ts",
-        "hash": "16684764791860170640"
-      },
-      {
         "file": ".github/skills/link-workspace-packages/SKILL.md",
         "hash": "15436383388001770446"
       },
       {
-        "file": ".github/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
+        "file": ".codex/config.toml",
+        "hash": "5987189001162246520"
       },
       {
-        "file": "dist/libs/ui/lib/table.d.ts",
-        "hash": "16470138779064126968"
+        "file": ".opencode/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
       },
       {
-        "file": "dist/libs/ui/lib/switch.d.ts",
-        "hash": "11433177538688441182"
-      },
-      {
-        "file": ".gemini/commands/monitor-ci.toml",
-        "hash": "4304691497468008862"
+        "file": ".github/prompts/monitor-ci.prompt.md",
+        "hash": "8137362928748981528"
       },
       {
         "file": ".yarn/install-state.gz",
@@ -224,264 +100,64 @@
         "hash": "9330328125511211617"
       },
       {
-        "file": "dist/libs/ui/index.js",
-        "hash": "7992250195803999293"
-      },
-      {
-        "file": "dist/libs/ui/lib/tabs.d.ts",
-        "hash": "8435229477688132480"
-      },
-      {
-        "file": ".agents/skills/link-workspace-packages/SKILL.md",
-        "hash": "15436383388001770446"
-      },
-      {
-        "file": ".storybook-mcp-cache.json",
-        "hash": "3265426592877147960"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/SKILL.md",
-        "hash": "8925268942706372174"
-      },
-      {
-        "file": ".github/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
-      },
-      {
-        "file": "dist/libs/ui/lib/utils/utils.d.ts",
-        "hash": "9096815511082838764"
-      },
-      {
-        "file": "dist/libs/ui/server-CtV5FUYw.mjs",
-        "hash": "10676618261090765320"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "13245241962205624202"
-      },
-      {
-        "file": "pnpm-lock.yaml",
-        "hash": "5962576477075383534"
-      },
-      {
-        "file": ".github/skills/nx-plugins/SKILL.md",
-        "hash": "17761452540263218782"
-      },
-      {
-        "file": "tsconfig.base.json",
-        "hash": "18318658109744776233"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/GRADLE.md",
-        "hash": "3571850575232446918"
-      },
-      {
-        "file": ".github/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": ".github/skills/nx-import/references/JEST.md",
-        "hash": "17388362190464741914"
-      },
-      {
-        "file": "AGENTS.md",
-        "hash": "5621973567853141162"
-      },
-      {
-        "file": "dist/libs/ui/lib/input.d.ts",
-        "hash": "7363413368511557629"
-      },
-      {
-        "file": ".agents/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/NEXT.md",
-        "hash": "10590097548337933652"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/references/fix-flows.md",
+        "file": ".github/skills/monitor-ci/references/fix-flows.md",
         "hash": "10043923144049437139"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/scripts/ci-state-update.mjs",
-        "hash": "1300418153997961792"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/scripts/ci-poll-decide.mjs",
-        "hash": "9697801980134089087"
-      },
-      {
-        "file": "dist/libs/ui/lib/ui.d.ts",
-        "hash": "16530001646527221749"
-      },
-      {
-        "file": "dist/libs/ui/package.json",
-        "hash": "13069177810761078152"
-      },
-      {
-        "file": "dist/libs/ui/ui.css",
-        "hash": "3164385761052217495"
-      },
-      {
-        "file": "dist/libs/ui/index.d.ts",
-        "hash": "10004183151050392131"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "7311729156798379896"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "2515235736344829863"
-      },
-      {
-        "file": ".github/prompts/monitor-ci.prompt.md",
-        "hash": "8137362928748981528"
-      },
-      {
-        "file": ".opencode/commands/monitor-ci.md",
-        "hash": "3630956545876491923"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "6870352021923392442"
-      },
-      {
-        "file": "nx.json",
-        "hash": "6971641194508559161"
-      },
-      {
-        "file": ".codex/config.toml",
-        "hash": "5987189001162246520"
-      },
-      {
-        "file": ".github/skills/nx-workspace/SKILL.md",
-        "hash": "12877893594506374684"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/ESLINT.md",
-        "hash": "13530282936503679323"
-      },
-      {
-        "file": ".github/skills/nx-workspace/references/AFFECTED.md",
-        "hash": "5689225252238354455"
-      },
-      {
-        "file": ".opencode/skills/nx-run-tasks/SKILL.md",
-        "hash": "6310165843200780094"
       },
       {
         "file": "dist/libs/ui/lib/dialog.d.ts",
         "hash": "14863658772042734264"
       },
       {
-        "file": ".github/skills/nx-import/references/NEXT.md",
-        "hash": "10590097548337933652"
-      },
-      {
-        "file": "dist/libs/ui/lib/card.d.ts",
-        "hash": "4601968657269787249"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "9430166341120122740"
-      },
-      {
-        "file": ".gemini/settings.json",
-        "hash": "5921792102792576356"
-      },
-      {
-        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "file": ".opencode/skills/monitor-ci/scripts/ci-poll-decide.mjs",
         "hash": "9697801980134089087"
       },
       {
-        "file": "dist/libs/ui/lib/hello-server-view.d.ts",
-        "hash": "3505953783045308262"
+        "file": "opencode.json",
+        "hash": "16592868722877903603"
       },
       {
-        "file": "storybook-mcp.config.json",
-        "hash": "395500668185757344"
+        "file": ".agents/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
       },
       {
-        "file": ".opencode/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
+        "file": "AGENTS.md",
+        "hash": "5621973567853141162"
       },
       {
-        "file": ".opencode/skills/nx-workspace/references/AFFECTED.md",
-        "hash": "5689225252238354455"
+        "file": ".agents/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
       },
       {
         "file": "biome.json",
         "hash": "14110904320691185171"
       },
       {
-        "file": "dist/libs/ui/lib/separator.d.ts",
-        "hash": "16512088933964522662"
+        "file": ".prettierignore",
+        "hash": "8178980576928756596"
+      },
+      {
+        "file": "dist/libs/ui/lib/hello-server-view.d.ts",
+        "hash": "3505953783045308262"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
+      },
+      {
+        "file": "dist/libs/ui/lib/utils/utils.d.ts",
+        "hash": "9096815511082838764"
+      },
+      {
+        "file": "dist/libs/ui/index.js",
+        "hash": "8723003519812441152"
       },
       {
         "file": "dist/libs/ui/lib/badge.d.ts",
         "hash": "15922426620552626192"
       },
       {
-        "file": ".opencode/skills/link-workspace-packages/SKILL.md",
-        "hash": "15436383388001770446"
-      },
-      {
-        "file": "dist/libs/ui/lib/avatar.d.ts",
-        "hash": "8679752307234183532"
-      },
-      {
-        "file": ".claude/settings.json",
-        "hash": "4174402289047638020"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/NEXT.md",
-        "hash": "10590097548337933652"
-      },
-      {
-        "file": ".agents/skills/nx-workspace/SKILL.md",
-        "hash": "12877893594506374684"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/GRADLE.md",
-        "hash": "3571850575232446918"
-      },
-      {
-        "file": ".github/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
-      },
-      {
-        "file": ".opencode/skills/nx-plugins/SKILL.md",
-        "hash": "17761452540263218782"
-      },
-      {
-        "file": "dist/libs/ui/lib/hello-server.d.ts",
-        "hash": "7655344120743806497"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/scripts/ci-state-update.mjs",
-        "hash": "1300418153997961792"
-      },
-      {
-        "file": ".github/skills/monitor-ci/SKILL.md",
-        "hash": "8925268942706372174"
-      },
-      {
-        "file": ".codex/agents/ci-monitor-subagent.toml",
-        "hash": "4961875514327907746"
-      },
-      {
-        "file": ".github/skills/monitor-ci/references/fix-flows.md",
-        "hash": "10043923144049437139"
-      },
-      {
-        "file": ".agents/skills/nx-workspace/references/AFFECTED.md",
-        "hash": "5689225252238354455"
+        "file": "eslint.config.mjs",
+        "hash": "7311729156798379896"
       },
       {
         "file": ".github/skills/monitor-ci/scripts/ci-state-update.mjs",
@@ -492,19 +168,804 @@
         "hash": "12877893594506374684"
       },
       {
-        "file": "dist/libs/ui/lib/stat.d.ts",
-        "hash": "5765034991794850379"
+        "file": ".opencode/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
+      },
+      {
+        "file": "dist/libs/ui/lib/chart.d.ts",
+        "hash": "8735675807890684129"
+      },
+      {
+        "file": ".cursor/hooks/state/continual-learning.json",
+        "hash": "690773748137394728"
+      },
+      {
+        "file": ".github/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
       },
       {
         "file": ".agents/skills/nx-import/references/JEST.md",
         "hash": "17388362190464741914"
       },
       {
-        "file": ".prettierignore",
-        "hash": "8178980576928756596"
+        "file": ".agents/skills/monitor-ci/references/fix-flows.md",
+        "hash": "10043923144049437139"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".opencode/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "1300418153997961792"
+      },
+      {
+        "file": ".github/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": "dist/libs/ui/lib/ui.d.ts",
+        "hash": "16530001646527221749"
+      },
+      {
+        "file": ".github/skills/monitor-ci/SKILL.md",
+        "hash": "8925268942706372174"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
+      },
+      {
+        "file": ".gemini/commands/monitor-ci.toml",
+        "hash": "4304691497468008862"
+      },
+      {
+        "file": "dist/libs/ui/index.d.ts",
+        "hash": "53399905905234628"
+      },
+      {
+        "file": ".opencode/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": ".claude/settings.json",
+        "hash": "4174402289047638020"
+      },
+      {
+        "file": ".agents/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": ".gemini/settings.json",
+        "hash": "5921792102792576356"
+      },
+      {
+        "file": ".github/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": "dist/libs/ui/lib/hello-server.d.ts",
+        "hash": "7655344120743806497"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "9697801980134089087"
+      },
+      {
+        "file": ".agents/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": ".agents/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "1300418153997961792"
+      },
+      {
+        "file": "dist/libs/ui/lib/stat.d.ts",
+        "hash": "5765034991794850379"
+      },
+      {
+        "file": "storybook-mcp.config.json",
+        "hash": "395500668185757344"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "dist/libs/ui/lib/input.d.ts",
+        "hash": "7363413368511557629"
+      },
+      {
+        "file": "dist/libs/ui/ui.css",
+        "hash": "103286951268126309"
+      },
+      {
+        "file": ".github/workflows/ci.yml",
+        "hash": "13721736943148416021"
+      },
+      {
+        "file": ".github/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
+      },
+      {
+        "file": ".github/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": "dist/libs/ui/README.md",
+        "hash": "12971312433074001572"
+      },
+      {
+        "file": "CLAUDE.md",
+        "hash": "3693179293707062853"
+      },
+      {
+        "file": "nx.json",
+        "hash": "6971641194508559161"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "7801070921189977069"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".github/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
+      },
+      {
+        "file": "package.json",
+        "hash": "13474317333512161221"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "10066300031063478629"
+      },
+      {
+        "file": ".opencode/skills/monitor-ci/SKILL.md",
+        "hash": "8925268942706372174"
+      },
+      {
+        "file": ".agents/skills/monitor-ci/SKILL.md",
+        "hash": "8925268942706372174"
+      },
+      {
+        "file": "dist/libs/ui/lib/table.d.ts",
+        "hash": "16470138779064126968"
+      },
+      {
+        "file": "dist/libs/ui/lib/switch.d.ts",
+        "hash": "11433177538688441182"
+      },
+      {
+        "file": "README.md",
+        "hash": "13116980625200384437"
+      },
+      {
+        "file": "dist/libs/ui/lib/button.d.ts",
+        "hash": "6730999639229860716"
+      },
+      {
+        "file": "dist/libs/ui/lib/separator.d.ts",
+        "hash": "16512088933964522662"
+      },
+      {
+        "file": ".github/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
+      },
+      {
+        "file": ".github/skills/nx-import/references/JEST.md",
+        "hash": "17388362190464741914"
+      },
+      {
+        "file": ".opencode/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "18318658109744776233"
+      },
+      {
+        "file": ".opencode/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": "dist/libs/ui/server.d.ts",
+        "hash": "14606234414453478302"
+      },
+      {
+        "file": ".opencode/agents/ci-monitor-subagent.md",
+        "hash": "15590325861656077491"
+      },
+      {
+        "file": ".agents/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "9697801980134089087"
+      },
+      {
+        "file": ".agents/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": "dist/libs/ui/lib/tabs.d.ts",
+        "hash": "8435229477688132480"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/JEST.md",
+        "hash": "17388362190464741914"
+      },
+      {
+        "file": ".agents/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
+      },
+      {
+        "file": ".github/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": "dist/libs/ui/server-CtV5FUYw.mjs",
+        "hash": "10676618261090765320"
+      },
+      {
+        "file": ".cursor/hooks/state/continual-learning-index.json",
+        "hash": "8113478381169413066"
+      },
+      {
+        "file": ".github/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".storybook-mcp-cache.json",
+        "hash": "3265426592877147960"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "13245241962205624202"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "2515235736344829863"
+      },
+      {
+        "file": ".opencode/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": ".opencode/skills/monitor-ci/references/fix-flows.md",
+        "hash": "10043923144049437139"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "7905537697796598757"
+      },
+      {
+        "file": ".agents/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": "dist/libs/ui/lib/avatar.d.ts",
+        "hash": "8679752307234183532"
+      },
+      {
+        "file": ".cursor/agents/ci-monitor-subagent.md",
+        "hash": "2785423232351903332"
+      },
+      {
+        "file": ".opencode/commands/monitor-ci.md",
+        "hash": "3630956545876491923"
+      },
+      {
+        "file": ".opencode/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "5962576477075383534"
+      },
+      {
+        "file": ".agents/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": "dist/libs/ui/lib/label.d.ts",
+        "hash": "16684764791860170640"
+      },
+      {
+        "file": "dist/libs/ui/package.json",
+        "hash": "13069177810761078152"
+      },
+      {
+        "file": ".codex/agents/ci-monitor-subagent.toml",
+        "hash": "4961875514327907746"
+      },
+      {
+        "file": ".github/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": ".github/skills/nx-workspace/SKILL.md",
+        "hash": "12877893594506374684"
+      },
+      {
+        "file": ".agents/skills/nx-workspace/SKILL.md",
+        "hash": "12877893594506374684"
       }
     ],
     "projectFileMap": {
+      "ui": [
+        {
+          "file": "libs/ui/.babelrc",
+          "hash": "2946678488919325452"
+        },
+        {
+          "file": "libs/ui/.storybook/main.ts",
+          "hash": "502841833886177692",
+          "deps": [
+            "npm:@storybook/nextjs"
+          ]
+        },
+        {
+          "file": "libs/ui/.storybook/preview.tsx",
+          "hash": "8402262853153116581",
+          "deps": [
+            "npm:@storybook/nextjs"
+          ]
+        },
+        {
+          "file": "libs/ui/README.md",
+          "hash": "12971312433074001572"
+        },
+        {
+          "file": "libs/ui/SERIAL_DUMP_2025-12-08 03-31-50.txt",
+          "hash": "17458930378049715395"
+        },
+        {
+          "file": "libs/ui/debug-storybook.log",
+          "hash": "2695703758024998236"
+        },
+        {
+          "file": "libs/ui/jest.config.cts",
+          "hash": "16112561112065893421"
+        },
+        {
+          "file": "libs/ui/package.json",
+          "hash": "13069177810761078152"
+        },
+        {
+          "file": "libs/ui/postcss.config.js",
+          "hash": "1946075535965830873"
+        },
+        {
+          "file": "libs/ui/project.json",
+          "hash": "12196302964876651695"
+        },
+        {
+          "file": "libs/ui/src/index.ts",
+          "hash": "1908798326122098036"
+        },
+        {
+          "file": "libs/ui/src/lib/avatar.stories.tsx",
+          "hash": "11263396124082759161",
+          "deps": [
+            "npm:@storybook/nextjs"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/avatar.test.tsx",
+          "hash": "15174610087817973602",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/avatar.tsx",
+          "hash": "16027053527274576561",
+          "deps": [
+            "npm:@radix-ui/react-avatar",
+            "npm:react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/badge.stories.tsx",
+          "hash": "16324691366817753257",
+          "deps": [
+            "npm:@storybook/nextjs"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/badge.test.tsx",
+          "hash": "15043310548516453111",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/badge.tsx",
+          "hash": "3038916510582869313",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/button.stories.tsx",
+          "hash": "5590343631988386730",
+          "deps": [
+            "npm:@storybook/nextjs",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/button.test.tsx",
+          "hash": "15920765316070839631",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/button.tsx",
+          "hash": "17909135629371288034",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-slot",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/card.stories.tsx",
+          "hash": "4888127913911833304",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/card.test.tsx",
+          "hash": "7822583044944306503",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/card.tsx",
+          "hash": "13954734306255050074",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/chart.stories.tsx",
+          "hash": "981624015902931971",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/chart.test.tsx",
+          "hash": "16913544464563394401",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/chart.tsx",
+          "hash": "5786429742553264793",
+          "deps": [
+            "npm:react",
+            "npm:recharts"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/dialog.stories.tsx",
+          "hash": "10411315193722142234",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/dialog.test.tsx",
+          "hash": "3391660016026660872",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/dialog.tsx",
+          "hash": "4385653264184527806",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-dialog",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server-view.stories.tsx",
+          "hash": "5329296709110081251",
+          "deps": [
+            "npm:@storybook/react",
+            "npm:storybook"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server-view.test.tsx",
+          "hash": "12825100694208793630",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server-view.tsx",
+          "hash": "3863728019362868508"
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server.stories.tsx",
+          "hash": "193510321520884299",
+          "deps": [
+            "npm:@storybook/react",
+            "npm:storybook"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server.test.tsx",
+          "hash": "15182753567965691319",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/hello-server.tsx",
+          "hash": "1960215687681935958"
+        },
+        {
+          "file": "libs/ui/src/lib/input.stories.tsx",
+          "hash": "14456616008148749186",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/input.test.tsx",
+          "hash": "1177139214393328812",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/input.tsx",
+          "hash": "15094351679568421225",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/label.stories.tsx",
+          "hash": "3436722370003194056",
+          "deps": [
+            "npm:@storybook/react",
+            "npm:storybook"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/label.test.tsx",
+          "hash": "6324549721738229232",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/label.tsx",
+          "hash": "7269446019571203604",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-label",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/separator.mdx",
+          "hash": "12938021150552167352"
+        },
+        {
+          "file": "libs/ui/src/lib/separator.stories.tsx",
+          "hash": "8483882993593025778",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/separator.test.tsx",
+          "hash": "3976085756265091594",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/separator.tsx",
+          "hash": "6667697526367059620",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-separator"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/stat.stories.tsx",
+          "hash": "1021943501465229345",
+          "deps": [
+            "npm:@storybook/react-vite",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/stat.test.tsx",
+          "hash": "15528190472443685469",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/stat.tsx",
+          "hash": "17200766226684048217",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/switch.stories.tsx",
+          "hash": "11855276164187091645",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/switch.test.tsx",
+          "hash": "7005360131518712228",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/switch.tsx",
+          "hash": "4238143468744875002",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-switch"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/table.stories.tsx",
+          "hash": "4264963131963310359",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/table.test.tsx",
+          "hash": "15777970459938893530",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/table.tsx",
+          "hash": "9683050939145120371",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/tabs.stories.tsx",
+          "hash": "17049311517181025925",
+          "deps": [
+            "npm:@storybook/react-vite"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/tabs.test.tsx",
+          "hash": "17221742256069003880",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/tabs.tsx",
+          "hash": "17041774270653270240",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-tabs"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/tokens.stories.tsx",
+          "hash": "16415979146752410343",
+          "deps": [
+            "npm:@storybook/nextjs"
+          ]
+        },
+        {
+          "file": "libs/ui/src/lib/utils/utils.ts",
+          "hash": "7693891966047857635",
+          "deps": [
+            "npm:clsx",
+            "npm:tailwind-merge"
+          ]
+        },
+        {
+          "file": "libs/ui/src/server.ts",
+          "hash": "832570778907758242"
+        },
+        {
+          "file": "libs/ui/src/styles/globals.css",
+          "hash": "11388218594022566860"
+        },
+        {
+          "file": "libs/ui/src/styles/globals.module.css",
+          "hash": "11388218594022566860"
+        },
+        {
+          "file": "libs/ui/src/styles/tokens-theme.css",
+          "hash": "6589971999668348424"
+        },
+        {
+          "file": "libs/ui/tsconfig.json",
+          "hash": "6116794193778111237"
+        },
+        {
+          "file": "libs/ui/tsconfig.lib.json",
+          "hash": "18173918351653007781"
+        },
+        {
+          "file": "libs/ui/tsconfig.spec.json",
+          "hash": "3587110514137431320"
+        },
+        {
+          "file": "libs/ui/tsconfig.storybook.json",
+          "hash": "9874111605675537977"
+        },
+        {
+          "file": "libs/ui/vite.config.mts",
+          "hash": "12591208155650724750",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react",
+            "npm:vite-plugin-dts",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
       "dashboard": [
         {
           "file": "apps/dashboard/.swcrc",
@@ -531,7 +992,7 @@
         },
         {
           "file": "apps/dashboard/next-env.d.ts",
-          "hash": "373744204795424001"
+          "hash": "18119713333627316080"
         },
         {
           "file": "apps/dashboard/next.config.js",
@@ -649,560 +1110,6 @@
         {
           "file": "apps/dashboard/tsconfig.spec.json",
           "hash": "15520092071495420428"
-        }
-      ],
-      "ui": [
-        {
-          "file": "libs/ui/.babelrc",
-          "hash": "2946678488919325452"
-        },
-        {
-          "file": "libs/ui/.storybook/main.ts",
-          "hash": "502841833886177692",
-          "deps": [
-            "npm:@storybook/nextjs"
-          ]
-        },
-        {
-          "file": "libs/ui/.storybook/preview.tsx",
-          "hash": "9953783835202943804",
-          "deps": [
-            "npm:@storybook/nextjs"
-          ]
-        },
-        {
-          "file": "libs/ui/README.md",
-          "hash": "12971312433074001572"
-        },
-        {
-          "file": "libs/ui/SERIAL_DUMP_2025-12-08 03-31-50.txt",
-          "hash": "17458930378049715395"
-        },
-        {
-          "file": "libs/ui/debug-storybook.log",
-          "hash": "17379516932869789269"
-        },
-        {
-          "file": "libs/ui/jest.config.cts",
-          "hash": "16112561112065893421"
-        },
-        {
-          "file": "libs/ui/package.json",
-          "hash": "13069177810761078152"
-        },
-        {
-          "file": "libs/ui/postcss.config.js",
-          "hash": "1946075535965830873"
-        },
-        {
-          "file": "libs/ui/project.json",
-          "hash": "12196302964876651695"
-        },
-        {
-          "file": "libs/ui/src/index.ts",
-          "hash": "1908798326122098036"
-        },
-        {
-          "file": "libs/ui/src/lib/avatar.mdx",
-          "hash": "5980001634142170306"
-        },
-        {
-          "file": "libs/ui/src/lib/avatar.stories.tsx",
-          "hash": "12690248548819481526",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/avatar.test.tsx",
-          "hash": "7608155872539680723",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/avatar.tsx",
-          "hash": "16027053527274576561",
-          "deps": [
-            "npm:@radix-ui/react-avatar",
-            "npm:react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/badge.mdx",
-          "hash": "2854769088053033528"
-        },
-        {
-          "file": "libs/ui/src/lib/badge.stories.tsx",
-          "hash": "3752601327555835303",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/badge.test.tsx",
-          "hash": "15043310548516453111",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/badge.tsx",
-          "hash": "3038916510582869313",
-          "deps": [
-            "npm:react",
-            "npm:class-variance-authority"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/button.mdx",
-          "hash": "3253351504264331756"
-        },
-        {
-          "file": "libs/ui/src/lib/button.stories.tsx",
-          "hash": "3222760957935183294",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/button.test.tsx",
-          "hash": "15920765316070839631",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/button.tsx",
-          "hash": "17909135629371288034",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-slot",
-            "npm:class-variance-authority"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/card.mdx",
-          "hash": "8613941692070044481"
-        },
-        {
-          "file": "libs/ui/src/lib/card.stories.tsx",
-          "hash": "14729913379159654368",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/card.test.tsx",
-          "hash": "7822583044944306503",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/card.tsx",
-          "hash": "13954734306255050074",
-          "deps": [
-            "npm:react",
-            "npm:class-variance-authority"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/chart.mdx",
-          "hash": "1991606190899542237"
-        },
-        {
-          "file": "libs/ui/src/lib/chart.stories.tsx",
-          "hash": "16047741146702676338",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/chart.test.tsx",
-          "hash": "16913544464563394401",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/chart.tsx",
-          "hash": "18220083449588289245",
-          "deps": [
-            "npm:react",
-            "npm:recharts"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/dialog.mdx",
-          "hash": "3030814567451938957"
-        },
-        {
-          "file": "libs/ui/src/lib/dialog.stories.tsx",
-          "hash": "9856524388085034306",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/dialog.test.tsx",
-          "hash": "3391660016026660872",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/dialog.tsx",
-          "hash": "4385653264184527806",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-dialog",
-            "npm:lucide-react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server-view.mdx",
-          "hash": "12288102533759785277"
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server-view.stories.tsx",
-          "hash": "5329296709110081251",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server-view.test.tsx",
-          "hash": "12825100694208793630",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server-view.tsx",
-          "hash": "3863728019362868508"
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server.mdx",
-          "hash": "4375017903604095052"
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server.stories.tsx",
-          "hash": "193510321520884299",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server.test.tsx",
-          "hash": "15182753567965691319",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/hello-server.tsx",
-          "hash": "1960215687681935958"
-        },
-        {
-          "file": "libs/ui/src/lib/input.mdx",
-          "hash": "5207593595618134304"
-        },
-        {
-          "file": "libs/ui/src/lib/input.stories.tsx",
-          "hash": "8177958010376717729",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/input.test.tsx",
-          "hash": "1177139214393328812",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/input.tsx",
-          "hash": "15094351679568421225",
-          "deps": [
-            "npm:react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/label.mdx",
-          "hash": "1005022911509086313"
-        },
-        {
-          "file": "libs/ui/src/lib/label.stories.tsx",
-          "hash": "3436722370003194056",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/label.test.tsx",
-          "hash": "6324549721738229232",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/label.tsx",
-          "hash": "7269446019571203604",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-label",
-            "npm:class-variance-authority"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/separator.mdx",
-          "hash": "11333924841878377927"
-        },
-        {
-          "file": "libs/ui/src/lib/separator.stories.tsx",
-          "hash": "3742066404063831319",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/separator.test.tsx",
-          "hash": "3976085756265091594",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/separator.tsx",
-          "hash": "6667697526367059620",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-separator"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/stat.mdx",
-          "hash": "1597834929229110063"
-        },
-        {
-          "file": "libs/ui/src/lib/stat.stories.tsx",
-          "hash": "1174589747234365116",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/stat.test.tsx",
-          "hash": "15528190472443685469",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/stat.tsx",
-          "hash": "17200766226684048217",
-          "deps": [
-            "npm:react",
-            "npm:class-variance-authority",
-            "npm:lucide-react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/switch.mdx",
-          "hash": "10786298379410004534"
-        },
-        {
-          "file": "libs/ui/src/lib/switch.stories.tsx",
-          "hash": "14338452598263918900",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/switch.test.tsx",
-          "hash": "7005360131518712228",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/switch.tsx",
-          "hash": "4238143468744875002",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-switch"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/table.mdx",
-          "hash": "18383013444784786282"
-        },
-        {
-          "file": "libs/ui/src/lib/table.stories.tsx",
-          "hash": "18376779457419772140",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/table.test.tsx",
-          "hash": "15777970459938893530",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/table.tsx",
-          "hash": "9683050939145120371",
-          "deps": [
-            "npm:react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/tabs.mdx",
-          "hash": "9500900055831651540"
-        },
-        {
-          "file": "libs/ui/src/lib/tabs.stories.tsx",
-          "hash": "2816798786256898566",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/tabs.test.tsx",
-          "hash": "17221742256069003880",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/tabs.tsx",
-          "hash": "17041774270653270240",
-          "deps": [
-            "npm:react",
-            "npm:@radix-ui/react-tabs"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/tokens.stories.tsx",
-          "hash": "16415979146752410343",
-          "deps": [
-            "npm:@storybook/nextjs"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/ui.mdx",
-          "hash": "13309998506817943511"
-        },
-        {
-          "file": "libs/ui/src/lib/ui.spec.tsx",
-          "hash": "7298740781061202243",
-          "deps": [
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/ui.stories.tsx",
-          "hash": "16110444378428481343",
-          "deps": [
-            "npm:@storybook/react",
-            "npm:storybook"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/ui.test.tsx",
-          "hash": "15147342200914865980",
-          "deps": [
-            "npm:vitest",
-            "npm:@testing-library/react"
-          ]
-        },
-        {
-          "file": "libs/ui/src/lib/ui.tsx",
-          "hash": "13823793475184460964"
-        },
-        {
-          "file": "libs/ui/src/lib/utils/utils.ts",
-          "hash": "7693891966047857635",
-          "deps": [
-            "npm:clsx",
-            "npm:tailwind-merge"
-          ]
-        },
-        {
-          "file": "libs/ui/src/server.ts",
-          "hash": "832570778907758242"
-        },
-        {
-          "file": "libs/ui/src/styles/globals.css",
-          "hash": "11388218594022566860"
-        },
-        {
-          "file": "libs/ui/src/styles/globals.module.css",
-          "hash": "11388218594022566860"
-        },
-        {
-          "file": "libs/ui/src/styles/tokens-theme.css",
-          "hash": "6589971999668348424"
-        },
-        {
-          "file": "libs/ui/tsconfig.json",
-          "hash": "6116794193778111237"
-        },
-        {
-          "file": "libs/ui/tsconfig.lib.json",
-          "hash": "18173918351653007781"
-        },
-        {
-          "file": "libs/ui/tsconfig.spec.json",
-          "hash": "3587110514137431320"
-        },
-        {
-          "file": "libs/ui/tsconfig.storybook.json",
-          "hash": "9874111605675537977"
-        },
-        {
-          "file": "libs/ui/vite.config.mts",
-          "hash": "12591208155650724750",
-          "deps": [
-            "npm:vite",
-            "npm:@vitejs/plugin-react",
-            "npm:vite-plugin-dts",
-            "npm:@nx/vite"
-          ]
         }
       ],
       "dashboard-e2e": [
