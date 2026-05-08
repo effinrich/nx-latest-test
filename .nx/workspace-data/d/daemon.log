@@ -46729,3 +46729,505 @@ Time taken for 'nx/core/project-json:createNodes' 0.6181000000001404ms
 [NX v22.7.1 Daemon Client] - 2026-05-08T13:41:52.237Z - [Messenger] Setting up socket listeners
 [NX v22.7.1 Daemon Client] - 2026-05-08T13:41:52.238Z - [Messenger] listen() complete
 Convert compiler options from json failed, No inputs were found in config file 'tsconfig.json'. Specified 'include' paths were '["jest.config.ts","jest.config.cts","src/**/*.test.ts","src/**/*.spec.ts","src/**/*.test.tsx","src/**/*.spec.tsx","src/**/*.test.js","src/**/*.spec.js","src/**/*.test.jsx","src/**/*.spec.jsx","src/**/*.d.ts"]' and 'exclude' paths were '["node_modules","jest.config.ts","jest.config.cts","**/*.spec.ts","**/*.test.ts","src/**/*.spec.ts","src/**/*.test.ts"]'.
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:53.972Z - Established a connection. Number of open connections: 8
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:53.972Z - Closed a connection. Number of open connections: 7
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:53.972Z - Established a connection. Number of open connections: 8
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:53.973Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:53.975Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.611Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.612Z - [Messenger] Message sent
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.613Z - Received raw message of length 72
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.613Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.614Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.614Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.614Z - [REQUEST]: Responding to the client. handleHashGlob
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.039699999999356805ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.614Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.614Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.614Z - [Messenger] Received message, length: 22
+Time taken for '@nx/next/plugin:createNodes' 3725.4326ms
+Time taken for 'HASH_GLOB round trip' 3.689400000000205ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.024400000000241562ms
+[isolated-plugin] shutting down worker for "@nx/next/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.619Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.618Z - [Messenger] Received message, length: 161
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.678Z - Closed a connection. Number of open connections: 7
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.679Z - [Messenger] Sending message type: GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.680Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-GLOB' 0.04359999999996944ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.681Z - Received raw message of length 73
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - Received json message of type GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - Serializing response for GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - Responding to GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - Done responding to the client handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.682Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.681Z - [Messenger] Received message, length: 3173
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.685Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.685Z - [Messenger] Message sent
+Time taken for 'GLOB round trip' 2.5635999999994965ms
+Time taken for 'deserialize daemon response - GLOB' 0.01929999999993015ms
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.021300000000337604ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.686Z - Received raw message of length 469
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.686Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.687Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.687Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.687Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.687Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.687Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.686Z - [Messenger] Received message, length: 114
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.725Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.725Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.04459999999926367ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Received raw message of length 76
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.728Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.729Z - [Messenger] Received message, length: 22
+Time taken for '@nx/playwright/plugin:createNodes' 3795.5078ms
+Time taken for 'HASH_GLOB round trip' 4.51720000000023ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.017299999999522697ms
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.731Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:55.730Z - [Messenger] Received message, length: 134
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:55.787Z - Closed a connection. Number of open connections: 6
+Time taken for '@nx/eslint/plugin:createNodes' 4283.5586ms
+Time taken for 'HASH_MULTI_GLOB round trip' 1.8672999999998865ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.015499999999519787ms
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:56.222Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:56.221Z - [Messenger] Received message, length: 96
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:56.288Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.048Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.049Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.03949999999986176ms
+(node:24456) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.051Z - Received raw message of length 160
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.051Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.052Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.052Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.052Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.052Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.052Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.052Z - [Messenger] Received message, length: 47
+Time taken for '@nx/jest/plugin:createNodes' 5059.4439ms
+Time taken for 'HASH_MULTI_GLOB round trip' 4.632200000000012ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.022700000000440923ms
+[isolated-plugin] shutting down worker for "@nx/jest/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.059Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.058Z - [Messenger] Received message, length: 47
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.063Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.067Z - Time taken for 'build-project-configs' 7826.667100000195ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.067Z - Time taken for 'createNodes:merge' 0.8639000002294779ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.067Z - Time taken for 'get-all-workspace-files' 0.049399999901652336ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.067Z - [Messenger] Received message, length: 47
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.071Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.072Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.072Z - Time taken for '@nx/vite/plugin:createDependencies' 8.211600000038743ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.072Z - Time taken for '@nx/storybook/plugin:createDependencies' 8.12749999947846ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.071Z - [Messenger] Received message, length: 155
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.071Z - [Messenger] Received message, length: 119
+Time taken for 'build typescript dependencies' 0.012000000104308128ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.076Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.076Z - [Messenger] Received message, length: 47
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.086Z - Wrote project graph cache to D:\documents-from-c\GitHub\nx-latest-test\.nx\workspace-data\project-graph.json
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.086Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.086Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.086Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'total for creating and serializing project graph' 7855.524900000542ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'total execution time for createProjectGraph()' 18.349799999967217ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'createDependencies' 15.070700000040233ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 14.904799999669194ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'createMetadata' 0.007599999196827412ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'serialize graph' 1.8595000002533197ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.087Z - Time taken for 'write cache' 6.040000000037253ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.089Z - Done responding to the client project-graph
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.089Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 7855. Response time: 3.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:41:57.089Z - [Messenger] Received message, length: 970282
+DEBUG nx::native::telemetry::service: Sent 1 events: [@nx/vite/plugin:createDependencies]
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.127Z - Closed a connection. Number of open connections: 4
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:41:57.133Z - Closed a connection. Number of open connections: 3
+DEBUG nx::native::telemetry::service: Sent 2 events: [@nx/storybook/plugin:createDependencies, nx/js/dependencies-and-lockfile:createDe]
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.656Z - [WATCHER]: .cursor/hooks/state/continual-learning.json was modified
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.657Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - .cursor/hooks/state/continual-learning.json
+Deleted:
+(none)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.657Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.657Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.772Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.772Z - [REQUEST]: .cursor/hooks/state/continual-learning.json
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.772Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/next/plugin"
+[isolated-plugin] spawned worker for "@nx/next/plugin" (pid: 57992, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-235-4867610.1051.sock)
+[plugin-client] restarting worker for "@nx/eslint/plugin"
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 40244, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-236-4867619.551.sock)
+[plugin-client] restarting worker for "@nx/playwright/plugin"
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 73784, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-237-4867628.5026.sock)
+[plugin-client] restarting worker for "@nx/jest/plugin"
+[isolated-plugin] spawned worker for "@nx/jest/plugin" (pid: 44908, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-238-4867636.97.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 29200, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-239-4867645.5479.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 17964, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-240-4867654.1328.sock)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:27.826Z - Time taken for 'hash changed files from watcher' 0.36679999995976686ms
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 10.339699999429286ms
+DEBUG nx::native::telemetry::service: Sent 1 events: [nx/js/dependencies-and-lockfile:createNo]
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.137Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.137Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.137Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.020400000736117363ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Received raw message of length 78
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.138Z - [Messenger] Message sent
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.01979999989271164ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Received raw message of length 65
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.138Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.138Z - [Messenger] Received message, length: 23
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.139Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:28.139Z - [Messenger] Received message, length: 21
+Time taken for '@nx/vite/plugin:createNodes' 314.95189999975264ms
+Time taken for 'HASH_MULTI_GLOB round trip' 1.975899999961257ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.01529999915510416ms
+Time taken for '@nx/storybook/plugin:createNodes' 315.2039999999106ms
+Time taken for 'HASH_GLOB round trip' 2.152900000102818ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.011300000362098217ms
+[isolated-plugin] connected to worker for "@nx/next/plugin" (pid: 57992)
+[plugin-worker] "@nx/next/plugin" (pid: 57992) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-235-4867610.1051.sock
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.559Z - Time taken for 'start-plugin-worker:@nx/next/plugin' 782.6743000000715ms
+Time taken for 'plugin worker 57992 code loading' 728.1684ms
+[plugin-worker] "@nx/next/plugin" (pid: 57992) connected
+[plugin-worker] "@nx/eslint/plugin" (pid: 40244) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-236-4867619.551.sock
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 40244)
+[plugin-worker] "@nx/eslint/plugin" (pid: 40244) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.576Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 791.5158999999985ms
+Time taken for 'plugin worker 40244 code loading' 735.8077999999999ms
+[plugin-worker] "@nx/playwright/plugin" (pid: 73784) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-237-4867628.5026.sock
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 73784)
+[plugin-worker] "@nx/playwright/plugin" (pid: 73784) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.602Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 808.296999999322ms
+Time taken for 'plugin worker 73784 code loading' 754.3752000000001ms
+[plugin-worker] "@nx/jest/plugin" (pid: 44908) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-238-4867636.97.sock
+[plugin-worker] "nx/core/package-json" (pid: 29200) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-239-4867645.5479.sock
+[plugin-worker] "nx/core/project-json" (pid: 17964) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-240-4867654.1328.sock
+Time taken for 'plugin worker 44908 code loading' 762.5454ms
+Time taken for 'plugin worker 17964 code loading' 744.8818ms
+Time taken for 'plugin worker 29200 code loading' 752.3837ms
+[isolated-plugin] connected to worker for "@nx/jest/plugin" (pid: 44908)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 29200)
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 17964)
+[plugin-worker] "nx/core/project-json" (pid: 17964) connected
+[plugin-worker] "@nx/jest/plugin" (pid: 44908) connected
+[plugin-worker] "nx/core/package-json" (pid: 29200) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.629Z - Time taken for 'start-plugin-worker:@nx/jest/plugin' 825.9771000007167ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.629Z - Time taken for 'start-plugin-worker:nx/core/package-json' 818.3382999999449ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:28.629Z - Time taken for 'start-plugin-worker:nx/core/project-json' 810.4358000000939ms
+[plugin-worker] "nx/core/project-json" (pid: 17964) loaded successfully
+[plugin-worker] "nx/core/package-json" (pid: 29200) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+Time taken for 'nx/core/package-json:createNodes' 4.5745999999999185ms
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[plugin-worker] "@nx/next/plugin" (pid: 57992) loaded successfully
+[plugin-worker] "@nx/eslint/plugin" (pid: 40244) loaded successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 73784) loaded successfully
+[plugin-worker] "@nx/jest/plugin" (pid: 44908) loaded successfully
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.605Z - Established a connection. Number of open connections: 4
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.605Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.606Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.608Z - Established a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.608Z - Closed a connection. Number of open connections: 4
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.651Z - Established a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.651Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.652Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.653Z - Established a connection. Number of open connections: 6
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.653Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.689Z - Established a connection. Number of open connections: 6
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.689Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:30.689Z - Established a connection. Number of open connections: 6
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.689Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:30.690Z - [Messenger] listen() complete
+Convert compiler options from json failed, No inputs were found in config file 'tsconfig.json'. Specified 'include' paths were '["jest.config.ts","jest.config.cts","src/**/*.test.ts","src/**/*.spec.ts","src/**/*.test.tsx","src/**/*.spec.tsx","src/**/*.test.js","src/**/*.spec.js","src/**/*.test.jsx","src/**/*.spec.jsx","src/**/*.d.ts"]' and 'exclude' paths were '["node_modules","jest.config.ts","jest.config.cts","**/*.spec.ts","**/*.test.ts","src/**/*.spec.ts","src/**/*.test.ts"]'.
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:32.424Z - Established a connection. Number of open connections: 7
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:32.426Z - Established a connection. Number of open connections: 8
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:32.426Z - Closed a connection. Number of open connections: 7
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:32.425Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:32.427Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.029Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.029Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.044399999999768625ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Received raw message of length 72
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.031Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.031Z - [Messenger] Received message, length: 22
+Time taken for '@nx/next/plugin:createNodes' 3711.7717000000002ms
+Time taken for 'HASH_GLOB round trip' 2.92620000000079ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.01929999999993015ms
+[isolated-plugin] shutting down worker for "@nx/next/plugin" after createNodes
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.064Z - [Messenger] Sending message type: GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.065Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-GLOB' 0.04510000000027503ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Received raw message of length 73
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Received json message of type GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Serializing response for GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Responding to GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Done responding to the client handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.067Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.066Z - [Messenger] Received message, length: 3173
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.071Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.072Z - [Messenger] Message sent
+Time taken for 'GLOB round trip' 2.7669000000005326ms
+Time taken for 'deserialize daemon response - GLOB' 0.023600000000442378ms
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.033999999999650754ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.073Z - Received raw message of length 469
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.073Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.074Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.074Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.074Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.074Z - [Messenger] Received message, length: 114
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.076Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.076Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 2.
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.087Z - Closed a connection. Number of open connections: 6
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.087Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.088Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.04460000000017317ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Received raw message of length 76
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.089Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.089Z - [Messenger] Received message, length: 22
+Time taken for '@nx/playwright/plugin:createNodes' 3684.2332ms
+Time taken for 'HASH_GLOB round trip' 2.6675999999997657ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.01589999999941938ms
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.153Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.273Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.274Z - [WATCHER]: .cursor/hooks/state/continual-learning.json was modified
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.274Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - .cursor/hooks/state/continual-learning.json
+Deleted:
+(none)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.274Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.489Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.489Z - [REQUEST]: .cursor/hooks/state/continual-learning.json
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.489Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/next/plugin"
+[isolated-plugin] spawned worker for "@nx/next/plugin" (pid: 17636, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-241-4874327.3617.sock)
+[plugin-client] restarting worker for "@nx/playwright/plugin"
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 24456, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-242-4874340.657.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 29560, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-243-4874349.9105.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 60756, socket: \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-244-4874359.8458.sock)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.537Z - Time taken for 'hash changed files from watcher' 0.3777999999001622ms
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 10.937299999408424ms
+DEBUG nx::native::telemetry::service: Sent 1 events: [nx/js/dependencies-and-lockfile:createNo]
+Time taken for 'HASH_MULTI_GLOB round trip' 2.4872999999997774ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.013199999999415013ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.851Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.851Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.851Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.018099999986588955ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Received raw message of length 65
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.851Z - [Messenger] Message sent
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - [REQUEST]: Responding to the client. handleHashGlob
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.01679999940097332ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Received raw message of length 78
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.852Z - [Messenger] Received message, length: 21
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.852Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.853Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.853Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.853Z - [Messenger] Received message, length: 23
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.855Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.855Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 3.
+Time taken for '@nx/storybook/plugin:createNodes' 317.20810000039637ms
+Time taken for 'HASH_GLOB round trip' 1.7505000000819564ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.00930000003427267ms
+Time taken for '@nx/vite/plugin:createNodes' 318.17149999924004ms
+Time taken for 'HASH_MULTI_GLOB round trip' 2.005199999548495ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.009800000116229057ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.948Z - [Messenger] Sending message type: GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:34.948Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-GLOB' 0.01900000000023283ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.950Z - Received raw message of length 73
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.950Z - Received json message of type GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.951Z - Serializing response for GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.951Z - Responding to GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.951Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.951Z - Done responding to the client handleGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:34.951Z - Handled json message GLOB. Handling time: 1. Response time: 0.
+[isolated-plugin] connected to worker for "@nx/next/plugin" (pid: 17636)
+[plugin-worker] "@nx/next/plugin" (pid: 17636) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-241-4874327.3617.sock
+[plugin-worker] "@nx/next/plugin" (pid: 17636) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.259Z - Time taken for 'start-plugin-worker:@nx/next/plugin' 765.3376000002027ms
+Time taken for 'plugin worker 17636 code loading' 708.7335ms
+[plugin-worker] "@nx/playwright/plugin" (pid: 24456) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-242-4874340.657.sock
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 24456)
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.280Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 774.2705000005662ms
+Time taken for 'plugin worker 24456 code loading' 719.0048999999999ms
+[plugin-worker] "@nx/playwright/plugin" (pid: 24456) connected
+[plugin-worker] "nx/core/package-json" (pid: 29560) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-243-4874349.9105.sock
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 29560)
+[plugin-worker] "nx/core/package-json" (pid: 29560) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.297Z - Time taken for 'start-plugin-worker:nx/core/package-json' 781.2791999997571ms
+[plugin-worker] "nx/core/project-json" (pid: 60756) listening on \\.\pipe\nx\C:\Users\Rich\AppData\Local\Temp\plugin67312-244-4874359.8458.sock
+Time taken for 'plugin worker 29560 code loading' 726.1486ms
+Time taken for 'plugin worker 60756 code loading' 722.6933ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 60756)
+[plugin-worker] "nx/core/project-json" (pid: 60756) connected
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.308Z - Time taken for 'start-plugin-worker:nx/core/project-json' 783.1552999997512ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.616Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.617Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.04239999999936117ms
+(node:44908) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[plugin-worker] "nx/core/project-json" (pid: 60756) loaded successfully
+[plugin-worker] "nx/core/package-json" (pid: 29560) loaded successfully
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.928Z - Received raw message of length 160
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.928Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.929Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.929Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.929Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.929Z - [Messenger] Received message, length: 47
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.931Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.931Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.931Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 2.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.931Z - [Messenger] Message sent
+Time taken for 'HASH_MULTI_GLOB round trip' 313.54419999999936ms
+Time taken for '@nx/jest/plugin:createNodes' 313.6306999999997ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.02299999999922875ms
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.019900000000234286ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.934Z - Received raw message of length 160
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.934Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.935Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.935Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.935Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.935Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.935Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:35.935Z - [Messenger] Received message, length: 47
+Time taken for '@nx/jest/plugin:createNodes' 318.6147000000001ms
+Time taken for 'HASH_MULTI_GLOB round trip' 4.462000000000444ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.014700000000630098ms
+[isolated-plugin] shutting down worker for "@nx/jest/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:35.998Z - Closed a connection. Number of open connections: 4
+Time taken for 'nx/core/project-json:createNodes' 0.6334000000001652ms
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+Time taken for 'nx/core/package-json:createNodes' 4.483999999999924ms
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[plugin-worker] "@nx/next/plugin" (pid: 17636) loaded successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 24456) loaded successfully
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.251Z - Established a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.251Z - Closed a connection. Number of open connections: 4
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.251Z - Established a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.251Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.252Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.307Z - Established a connection. Number of open connections: 6
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.307Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.307Z - [Messenger] Setting up socket listeners
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.308Z - [Messenger] listen() complete
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.310Z - Established a connection. Number of open connections: 6
+Time taken for '@nx/eslint/plugin:createNodes' 2758.4902999999995ms
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.416Z - [Messenger] Received message, length: 3173
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.422Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.423Z - [Messenger] Message sent
+Time taken for 'GLOB round trip' 2469.2304999999997ms
+Time taken for 'deserialize daemon response - GLOB' 0.0352999999995518ms
+Time taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.029199999999036663ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.427Z - Received raw message of length 469
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.427Z - Received json message of type HASH_MULTI_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Time taken for 'build-project-configs' 2936.129800000228ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Time taken for 'createNodes:merge' 0.9411999993026257ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Done responding to the client handleHashMultiGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.428Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:37.427Z - [Messenger] Received message, length: 114
+Time taken for 'HASH_MULTI_GLOB round trip' 5.907499999999345ms
+Time taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.03269999999974971ms
+Time taken for '@nx/eslint/plugin:createNodes' 2819.008599999999ms
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:37.550Z - Closed a connection. Number of open connections: 5
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.221Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.222Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.042899999999463034ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Received raw message of length 72
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.225Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.225Z - [Messenger] Received message, length: 22
+Time taken for '@nx/next/plugin:createNodes' 3247.0133ms
+Time taken for 'HASH_GLOB round trip' 4.127700000000004ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.0158000000001266ms
+[isolated-plugin] shutting down worker for "@nx/next/plugin" after createNodes
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.264Z - [Messenger] Sending message type: HASH_GLOB
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.264Z - [Messenger] Message sent
+Time taken for 'daemon-message-serialization-HASH_GLOB' 0.03920000000016444ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.266Z - Received raw message of length 76
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.266Z - Received json message of type HASH_GLOB
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.267Z - Serializing response for HASH_GLOB message in json mode
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.267Z - Responding to HASH_GLOB message
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.267Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.267Z - Done responding to the client handleHashGlob
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.267Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v22.7.1 Daemon Client] - 2026-05-08T13:42:40.266Z - [Messenger] Received message, length: 22
+Time taken for '@nx/playwright/plugin:createNodes' 3232.7273999999998ms
+Time taken for 'HASH_GLOB round trip' 2.460099999999329ms
+Time taken for 'deserialize daemon response - HASH_GLOB' 0.015199999999822467ms
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.278Z - Time taken for 'build-project-configs' 5780.365199999884ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.279Z - Time taken for 'createNodes:merge' 0.6944999992847443ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.279Z - Time taken for 'get-all-workspace-files' 0.04729999974370003ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.281Z - Time taken for '@nx/storybook/plugin:createDependencies' 6.147300000302494ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.282Z - Time taken for '@nx/vite/plugin:createDependencies' 6.89919999986887ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.282Z - Closed a connection. Number of open connections: 4
+Time taken for 'build typescript dependencies' 0.014900000765919685ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.291Z - [SYNC]: collect registered sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.292Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.292Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.292Z - [SYNC]: collect registered sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - Time taken for 'total execution time for createProjectGraph()' 17.513500000350177ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - Time taken for 'createDependencies' 14.469699999317527ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 14.414499999955297ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - Time taken for 'createMetadata' 0.005499999970197678ms
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.293Z - Time taken for 'serialize graph' 1.7983999997377396ms
+DEBUG nx::native::telemetry::service: Sent 1 events: [@nx/storybook/plugin:createDependencies]
+[NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.333Z - Closed a connection. Number of open connections: 3
+DEBUG nx::native::telemetry::service: Sent 2 events: [@nx/vite/plugin:createDependencies, nx/js/dependencies-and-lockfile:createDe]
