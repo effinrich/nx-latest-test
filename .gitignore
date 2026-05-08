@@ -2,3 +2,13 @@
 .claude/worktrees
 .claude/settings.local.json
 node_modules
+
+# Next.js
+.next
+out
+vite.config.*.timestamp*
+
+storybook-static
+.nx/cache
+.nx/workspace-data
+.nx/self-healing
