@@ -12,12 +12,12 @@
     "format": "nx format",
     "check": "nx check",
     "storybook": "nx storybook ui",
-    "build-storybook": "nx build-storybook ui"
+    "build-storybook": "nx build-storybook ui",
+    "prestorybook": "npx forgekit-storybook-mcp --cleanup-only"
   },
   "devDependencies": {
     "@babel/core": "^7.14.5",
     "@babel/preset-react": "^7.14.5",
-    "@effinrich/forgekit-storybook-plugin": "^2.1.2",
     "@eslint/js": "^9.8.0",
     "@next/eslint-plugin-next": "^16.1.6",
     "@nx/devkit": "22.7.1",
@@ -94,8 +94,11 @@
     "@radix-ui/react-slot": "^1.2.4",
     "@radix-ui/react-switch": "^1.2.6",
     "@radix-ui/react-tabs": "^1.1.13",
+    "@tidy/ui": "file:libs/ui",
+    "forgekit-storybook-mcp": "^1.2.1",
     "lucide-react": "^1.14.0",
     "next": "~16.1.6",
+    "next-themes": "^0.4.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "recharts": "^3.8.1"

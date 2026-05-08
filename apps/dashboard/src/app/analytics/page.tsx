@@ -1,3 +1,5 @@
+'use client'
+
 import {
   Card,
   CardContent,
@@ -11,49 +13,49 @@ import {
   Tabs,
   TabsContent,
   TabsList,
-  TabsTrigger,
-} from "@tidy/ui"
-import { TrendingUp, TrendingDown, Target, Percent } from "lucide-react"
+  TabsTrigger
+} from '@tidy/ui'
+import { TrendingUp, TrendingDown, Target, Percent } from 'lucide-react'
 
 // Sample data
 const monthlySpending = [
-  { month: "Jan", amount: 4200 },
-  { month: "Feb", amount: 3800 },
-  { month: "Mar", amount: 4500 },
-  { month: "Apr", amount: 3900 },
-  { month: "May", amount: 3241 },
+  { month: 'Jan', amount: 4200 },
+  { month: 'Feb', amount: 3800 },
+  { month: 'Mar', amount: 4500 },
+  { month: 'Apr', amount: 3900 },
+  { month: 'May', amount: 3241 }
 ]
 
 const categoryBreakdown = [
-  { category: "Housing", amount: 2500 },
-  { category: "Food", amount: 800 },
-  { category: "Transport", amount: 450 },
-  { category: "Utilities", amount: 320 },
-  { category: "Entertainment", amount: 280 },
-  { category: "Healthcare", amount: 150 },
+  { category: 'Housing', amount: 2500 },
+  { category: 'Food', amount: 800 },
+  { category: 'Transport', amount: 450 },
+  { category: 'Utilities', amount: 320 },
+  { category: 'Entertainment', amount: 280 },
+  { category: 'Healthcare', amount: 150 }
 ]
 
 const incomeVsExpenses = [
-  { month: "Jan", income: 8500, expenses: 4200 },
-  { month: "Feb", income: 8500, expenses: 3800 },
-  { month: "Mar", income: 9200, expenses: 4500 },
-  { month: "Apr", income: 8500, expenses: 3900 },
-  { month: "May", income: 10500, expenses: 3241 },
+  { month: 'Jan', income: 8500, expenses: 4200 },
+  { month: 'Feb', income: 8500, expenses: 3800 },
+  { month: 'Mar', income: 9200, expenses: 4500 },
+  { month: 'Apr', income: 8500, expenses: 3900 },
+  { month: 'May', income: 10500, expenses: 3241 }
 ]
 
 const savingsRate = [
-  { month: "Jan", rate: 51 },
-  { month: "Feb", rate: 55 },
-  { month: "Mar", rate: 51 },
-  { month: "Apr", rate: 54 },
-  { month: "May", rate: 69 },
+  { month: 'Jan', rate: 51 },
+  { month: 'Feb', rate: 55 },
+  { month: 'Mar', rate: 51 },
+  { month: 'Apr', rate: 54 },
+  { month: 'May', rate: 69 }
 ]
 
 const formatCurrency = (value: number) =>
-  value.toLocaleString("en-US", {
-    style: "currency",
-    currency: "USD",
-    maximumFractionDigits: 0,
+  value.toLocaleString('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    maximumFractionDigits: 0
   })
 
 export default function AnalyticsPage() {
@@ -61,12 +63,8 @@ export default function AnalyticsPage() {
     <div className="p-8 space-y-8">
       {/* Header */}
       <div>
-        <h1 className="font-heading text-2xl font-semibold tracking-tight">
-          Analytics
-        </h1>
-        <p className="text-muted-foreground">
-          Track your spending patterns and financial health
-        </p>
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">Analytics</h1>
+        <p className="text-muted-foreground">Track your spending patterns and financial health</p>
       </div>
 
       {/* Summary Cards */}
@@ -95,12 +93,7 @@ export default function AnalyticsPage() {
         </Card>
         <Card>
           <CardContent className="pt-6">
-            <Stat
-              label="Net Income"
-              value="$7,259"
-              change={22.4}
-              icon={<TrendingUp className="h-4 w-4" />}
-            />
+            <Stat label="Net Income" value="$7,259" change={22.4} icon={<TrendingUp className="h-4 w-4" />} />
           </CardContent>
         </Card>
         <Card>
@@ -130,18 +123,16 @@ export default function AnalyticsPage() {
             <Card>
               <CardHeader>
                 <CardTitle>Income vs Expenses</CardTitle>
-                <CardDescription>
-                  Monthly comparison of income and spending
-                </CardDescription>
+                <CardDescription>Monthly comparison of income and spending</CardDescription>
               </CardHeader>
               <CardContent>
                 <LineChart
                   data={incomeVsExpenses}
-                  dataKey={["income", "expenses"]}
+                  dataKey={['income', 'expenses']}
                   xAxisKey="month"
                   formatter={formatCurrency}
                   height={300}
-                  colors={["primary", "tertiary"]}
+                  colors={['primary', 'tertiary']}
                 />
               </CardContent>
             </Card>
@@ -149,9 +140,7 @@ export default function AnalyticsPage() {
             <Card>
               <CardHeader>
                 <CardTitle>Spending by Category</CardTitle>
-                <CardDescription>
-                  Where your money goes
-                </CardDescription>
+                <CardDescription>Where your money goes</CardDescription>
               </CardHeader>
               <CardContent>
                 <BarChart
@@ -171,9 +160,7 @@ export default function AnalyticsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Monthly Spending Trend</CardTitle>
-              <CardDescription>
-                Your spending over the past 5 months
-              </CardDescription>
+              <CardDescription>Your spending over the past 5 months</CardDescription>
             </CardHeader>
             <CardContent>
               <AreaChart
@@ -198,15 +185,13 @@ export default function AnalyticsPage() {
                     <div key={item.category} className="space-y-2">
                       <div className="flex items-center justify-between text-sm">
                         <span>{item.category}</span>
-                        <span className="font-medium">
-                          {formatCurrency(item.amount)}
-                        </span>
+                        <span className="font-medium">{formatCurrency(item.amount)}</span>
                       </div>
                       <div className="h-2 rounded-full bg-muted overflow-hidden">
                         <div
                           className="h-full bg-primary rounded-full"
                           style={{
-                            width: `${(item.amount / categoryBreakdown[0].amount) * 100}%`,
+                            width: `${(item.amount / categoryBreakdown[0].amount) * 100}%`
                           }}
                         />
                       </div>
@@ -223,28 +208,20 @@ export default function AnalyticsPage() {
               <CardContent>
                 <div className="space-y-4">
                   <div className="p-4 rounded-xl bg-tidy-success/10 border border-tidy-success/20">
-                    <p className="text-sm font-medium text-tidy-success">
-                      Great job!
-                    </p>
+                    <p className="text-sm font-medium text-tidy-success">Great job!</p>
                     <p className="text-sm text-muted-foreground mt-1">
                       You spent 8.1% less this month compared to your average.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-muted">
-                    <p className="text-sm font-medium">
-                      Top category: Housing
-                    </p>
+                    <p className="text-sm font-medium">Top category: Housing</p>
                     <p className="text-sm text-muted-foreground mt-1">
                       Housing accounts for 55% of your monthly expenses.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-muted">
-                    <p className="text-sm font-medium">
-                      Biggest change: Entertainment
-                    </p>
-                    <p className="text-sm text-muted-foreground mt-1">
-                      Down 15% from last month. Keep it up!
-                    </p>
+                    <p className="text-sm font-medium">Biggest change: Entertainment</p>
+                    <p className="text-sm text-muted-foreground mt-1">Down 15% from last month. Keep it up!</p>
                   </div>
                 </div>
               </CardContent>
@@ -256,9 +233,7 @@ export default function AnalyticsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Income Sources</CardTitle>
-              <CardDescription>
-                Your monthly income breakdown
-              </CardDescription>
+              <CardDescription>Your monthly income breakdown</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="space-y-6">
@@ -267,34 +242,20 @@ export default function AnalyticsPage() {
                     <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">
                       Primary Income
                     </p>
-                    <p className="font-heading text-2xl font-semibold mt-2">
-                      $8,500
-                    </p>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      Salary · Acme Inc
-                    </p>
+                    <p className="font-heading text-2xl font-semibold mt-2">$8,500</p>
+                    <p className="text-xs text-muted-foreground mt-1">Salary · Acme Inc</p>
                   </Card>
                   <Card variant="muted" className="p-4">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">
-                      Side Income
-                    </p>
-                    <p className="font-heading text-2xl font-semibold mt-2">
-                      $2,000
-                    </p>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      Freelance projects
-                    </p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Side Income</p>
+                    <p className="font-heading text-2xl font-semibold mt-2">$2,000</p>
+                    <p className="text-xs text-muted-foreground mt-1">Freelance projects</p>
                   </Card>
                   <Card variant="muted" className="p-4">
                     <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">
                       Passive Income
                     </p>
-                    <p className="font-heading text-2xl font-semibold mt-2">
-                      $245
-                    </p>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      Interest & dividends
-                    </p>
+                    <p className="font-heading text-2xl font-semibold mt-2">$245</p>
+                    <p className="text-xs text-muted-foreground mt-1">Interest & dividends</p>
                   </Card>
                 </div>
               </div>
@@ -306,9 +267,7 @@ export default function AnalyticsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Savings Rate Trend</CardTitle>
-              <CardDescription>
-                Percentage of income saved each month
-              </CardDescription>
+              <CardDescription>Percentage of income saved each month</CardDescription>
             </CardHeader>
             <CardContent>
               <AreaChart
@@ -325,13 +284,9 @@ export default function AnalyticsPage() {
           <div className="grid gap-4 md:grid-cols-2 mt-4">
             <Card variant="glass" className="p-6">
               <div>
-                <p className="text-[10px] font-bold uppercase tracking-widest opacity-80">
-                  Current Savings Rate
-                </p>
+                <p className="text-[10px] font-bold uppercase tracking-widest opacity-80">Current Savings Rate</p>
                 <p className="font-heading text-5xl font-semibold mt-2">69%</p>
-                <p className="text-sm opacity-80 mt-2">
-                  You're saving $7,259 this month
-                </p>
+                <p className="text-sm opacity-80 mt-2">You're saving $7,259 this month</p>
               </div>
             </Card>
 
@@ -349,9 +304,7 @@ export default function AnalyticsPage() {
                     <div className="h-2 rounded-full bg-muted overflow-hidden">
                       <div className="h-full w-[90%] bg-tidy-success rounded-full" />
                     </div>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      $45,230 of $50,000
-                    </p>
+                    <p className="text-xs text-muted-foreground mt-1">$45,230 of $50,000</p>
                   </div>
                   <div>
                     <div className="flex justify-between text-sm mb-2">
@@ -361,9 +314,7 @@ export default function AnalyticsPage() {
                     <div className="h-2 rounded-full bg-muted overflow-hidden">
                       <div className="h-full w-[45%] bg-primary rounded-full" />
                     </div>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      $2,250 of $5,000
-                    </p>
+                    <p className="text-xs text-muted-foreground mt-1">$2,250 of $5,000</p>
                   </div>
                   <div>
                     <div className="flex justify-between text-sm mb-2">
@@ -373,9 +324,7 @@ export default function AnalyticsPage() {
                     <div className="h-2 rounded-full bg-muted overflow-hidden">
                       <div className="h-full w-[15%] bg-primary rounded-full" />
                     </div>
-                    <p className="text-xs text-muted-foreground mt-1">
-                      $4,500 of $30,000
-                    </p>
+                    <p className="text-xs text-muted-foreground mt-1">$4,500 of $30,000</p>
                   </div>
                 </div>
               </CardContent>

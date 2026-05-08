@@ -19,7 +19,7 @@ import {
   TabsList,
   TabsTrigger,
 } from "@tidy/ui"
-import { User, Bell, Shield, CreditCard, Moon, Sun, Monitor } from "lucide-react"
+import { Bell, Shield, CreditCard, Moon, Sun, Monitor } from "lucide-react"
 
 export default function SettingsPage() {
   const { theme, setTheme } = useTheme()
@@ -28,12 +28,8 @@ export default function SettingsPage() {
     <div className="p-8 space-y-8">
       {/* Header */}
       <div>
-        <h1 className="font-heading text-2xl font-semibold tracking-tight">
-          Settings
-        </h1>
-        <p className="text-muted-foreground">
-          Manage your account and preferences
-        </p>
+        <h1 className="font-heading text-2xl font-semibold tracking-tight">Settings</h1>
+        <p className="text-muted-foreground">Manage your account and preferences</p>
       </div>
 
       <Tabs defaultValue="profile" className="space-y-6">
@@ -50,9 +46,7 @@ export default function SettingsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Profile Information</CardTitle>
-              <CardDescription>
-                Update your personal details and preferences
-              </CardDescription>
+              <CardDescription>Update your personal details and preferences</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="flex items-center gap-6">
@@ -63,9 +57,7 @@ export default function SettingsPage() {
                   <Button variant="secondary" size="sm">
                     Change Photo
                   </Button>
-                  <p className="text-xs text-muted-foreground mt-2">
-                    JPG, PNG or GIF. Max 2MB.
-                  </p>
+                  <p className="text-xs text-muted-foreground mt-2">JPG, PNG or GIF. Max 2MB.</p>
                 </div>
               </div>
 
@@ -102,20 +94,19 @@ export default function SettingsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Appearance</CardTitle>
-              <CardDescription>
-                Customize how the dashboard looks and feels
-              </CardDescription>
+              <CardDescription>Customize how the dashboard looks and feels</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div>
                 <h3 className="text-sm font-medium mb-4">Theme</h3>
                 <div className="grid grid-cols-3 gap-4">
                   <button
-                    onClick={() => setTheme("light")}
+                    type="button"
+                    onClick={() => setTheme('light')}
                     className={`flex flex-col items-center gap-2 p-4 rounded-xl border-2 transition-all ${
-                      theme === "light"
-                        ? "border-primary bg-primary/5"
-                        : "border-border hover:border-muted-foreground/30"
+                      theme === 'light'
+                        ? 'border-primary bg-primary/5'
+                        : 'border-border hover:border-muted-foreground/30'
                     }`}
                   >
                     <div className="h-12 w-12 rounded-full bg-white border border-border flex items-center justify-center">
@@ -124,11 +115,12 @@ export default function SettingsPage() {
                     <span className="text-sm font-medium">Light</span>
                   </button>
                   <button
-                    onClick={() => setTheme("dark")}
+                    type="button"
+                    onClick={() => setTheme('dark')}
                     className={`flex flex-col items-center gap-2 p-4 rounded-xl border-2 transition-all ${
-                      theme === "dark"
-                        ? "border-primary bg-primary/5"
-                        : "border-border hover:border-muted-foreground/30"
+                      theme === 'dark'
+                        ? 'border-primary bg-primary/5'
+                        : 'border-border hover:border-muted-foreground/30'
                     }`}
                   >
                     <div className="h-12 w-12 rounded-full bg-slate-900 flex items-center justify-center">
@@ -137,14 +129,15 @@ export default function SettingsPage() {
                     <span className="text-sm font-medium">Dark</span>
                   </button>
                   <button
-                    onClick={() => setTheme("system")}
+                    type="button"
+                    onClick={() => setTheme('system')}
                     className={`flex flex-col items-center gap-2 p-4 rounded-xl border-2 transition-all ${
-                      theme === "system"
-                        ? "border-primary bg-primary/5"
-                        : "border-border hover:border-muted-foreground/30"
+                      theme === 'system'
+                        ? 'border-primary bg-primary/5'
+                        : 'border-border hover:border-muted-foreground/30'
                     }`}
                   >
-                    <div className="h-12 w-12 rounded-full bg-gradient-to-br from-white to-slate-900 flex items-center justify-center">
+                    <div className="h-12 w-12 rounded-full bg-linear-to-br from-white to-slate-900 flex items-center justify-center">
                       <Monitor className="h-6 w-6" />
                     </div>
                     <span className="text-sm font-medium">System</span>
@@ -160,18 +153,14 @@ export default function SettingsPage() {
                   <div className="flex items-center justify-between">
                     <div>
                       <p className="text-sm font-medium">Compact Mode</p>
-                      <p className="text-xs text-muted-foreground">
-                        Reduce spacing for a denser layout
-                      </p>
+                      <p className="text-xs text-muted-foreground">Reduce spacing for a denser layout</p>
                     </div>
                     <Switch />
                   </div>
                   <div className="flex items-center justify-between">
                     <div>
                       <p className="text-sm font-medium">Show Amounts</p>
-                      <p className="text-xs text-muted-foreground">
-                        Display monetary values throughout
-                      </p>
+                      <p className="text-xs text-muted-foreground">Display monetary values throughout</p>
                     </div>
                     <Switch defaultChecked />
                   </div>
@@ -186,9 +175,7 @@ export default function SettingsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Notifications</CardTitle>
-              <CardDescription>
-                Configure how you receive updates and alerts
-              </CardDescription>
+              <CardDescription>Configure how you receive updates and alerts</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
@@ -199,9 +186,7 @@ export default function SettingsPage() {
                     </div>
                     <div>
                       <p className="text-sm font-medium">Push Notifications</p>
-                      <p className="text-xs text-muted-foreground">
-                        Receive alerts on your device
-                      </p>
+                      <p className="text-xs text-muted-foreground">Receive alerts on your device</p>
                     </div>
                   </div>
                   <Switch defaultChecked />
@@ -212,9 +197,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-sm font-medium">Transaction Alerts</p>
-                    <p className="text-xs text-muted-foreground">
-                      Get notified for every transaction
-                    </p>
+                    <p className="text-xs text-muted-foreground">Get notified for every transaction</p>
                   </div>
                   <Switch defaultChecked />
                 </div>
@@ -222,9 +205,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-sm font-medium">Large Transaction Alerts</p>
-                    <p className="text-xs text-muted-foreground">
-                      Notify for transactions over $500
-                    </p>
+                    <p className="text-xs text-muted-foreground">Notify for transactions over $500</p>
                   </div>
                   <Switch defaultChecked />
                 </div>
@@ -232,9 +213,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-sm font-medium">Weekly Summary</p>
-                    <p className="text-xs text-muted-foreground">
-                      Receive a weekly spending report
-                    </p>
+                    <p className="text-xs text-muted-foreground">Receive a weekly spending report</p>
                   </div>
                   <Switch defaultChecked />
                 </div>
@@ -242,9 +221,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-sm font-medium">Goal Progress</p>
-                    <p className="text-xs text-muted-foreground">
-                      Updates on savings goal milestones
-                    </p>
+                    <p className="text-xs text-muted-foreground">Updates on savings goal milestones</p>
                   </div>
                   <Switch defaultChecked />
                 </div>
@@ -252,9 +229,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-sm font-medium">Marketing Emails</p>
-                    <p className="text-xs text-muted-foreground">
-                      News and feature announcements
-                    </p>
+                    <p className="text-xs text-muted-foreground">News and feature announcements</p>
                   </div>
                   <Switch />
                 </div>
@@ -268,9 +243,7 @@ export default function SettingsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Security</CardTitle>
-              <CardDescription>
-                Manage your account security settings
-              </CardDescription>
+              <CardDescription>Manage your account security settings</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
@@ -279,9 +252,7 @@ export default function SettingsPage() {
                     <Shield className="h-5 w-5 text-tidy-success" />
                     <div>
                       <p className="text-sm font-medium">Two-Factor Authentication</p>
-                      <p className="text-xs text-muted-foreground">
-                        Enabled via authenticator app
-                      </p>
+                      <p className="text-xs text-muted-foreground">Enabled via authenticator app</p>
                     </div>
                   </div>
                   <Button variant="outline" size="sm">
@@ -295,9 +266,7 @@ export default function SettingsPage() {
                     <Input type="password" defaultValue="••••••••••••" disabled />
                     <Button variant="outline">Change</Button>
                   </div>
-                  <p className="text-xs text-muted-foreground">
-                    Last changed 3 months ago
-                  </p>
+                  <p className="text-xs text-muted-foreground">Last changed 3 months ago</p>
                 </div>
 
                 <Separator />
@@ -308,20 +277,14 @@ export default function SettingsPage() {
                     <div className="flex items-center justify-between p-3 rounded-lg border border-border">
                       <div>
                         <p className="text-sm font-medium">Chrome on MacBook Pro</p>
-                        <p className="text-xs text-muted-foreground">
-                          San Francisco, CA · Current session
-                        </p>
+                        <p className="text-xs text-muted-foreground">San Francisco, CA · Current session</p>
                       </div>
-                      <span className="text-xs text-tidy-success font-medium">
-                        Active now
-                      </span>
+                      <span className="text-xs text-tidy-success font-medium">Active now</span>
                     </div>
                     <div className="flex items-center justify-between p-3 rounded-lg border border-border">
                       <div>
                         <p className="text-sm font-medium">Safari on iPhone 15</p>
-                        <p className="text-xs text-muted-foreground">
-                          San Francisco, CA · 2 hours ago
-                        </p>
+                        <p className="text-xs text-muted-foreground">San Francisco, CA · 2 hours ago</p>
                       </div>
                       <Button variant="ghost" size="sm" className="text-destructive">
                         Revoke
@@ -339,23 +302,15 @@ export default function SettingsPage() {
           <Card>
             <CardHeader>
               <CardTitle>Billing & Subscription</CardTitle>
-              <CardDescription>
-                Manage your subscription and payment methods
-              </CardDescription>
+              <CardDescription>Manage your subscription and payment methods</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <Card variant="glass" className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-widest opacity-80">
-                      Current Plan
-                    </p>
-                    <p className="font-heading text-2xl font-semibold mt-1">
-                      Tidy Pro
-                    </p>
-                    <p className="text-sm opacity-80 mt-1">
-                      $9.99/month · Renews May 15
-                    </p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest opacity-80">Current Plan</p>
+                    <p className="font-heading text-2xl font-semibold mt-1">Tidy Pro</p>
+                    <p className="text-sm opacity-80 mt-1">$9.99/month · Renews May 15</p>
                   </div>
                   <Button variant="secondary">Manage Plan</Button>
                 </div>
@@ -371,9 +326,7 @@ export default function SettingsPage() {
                       </div>
                       <div>
                         <p className="text-sm font-medium">Visa ending in 4829</p>
-                        <p className="text-xs text-muted-foreground">
-                          Expires 12/26
-                        </p>
+                        <p className="text-xs text-muted-foreground">Expires 12/26</p>
                       </div>
                     </div>
                     <span className="text-xs font-medium text-primary">Default</span>
@@ -390,14 +343,11 @@ export default function SettingsPage() {
                 <h3 className="text-sm font-medium mb-4">Billing History</h3>
                 <div className="space-y-2">
                   {[
-                    { date: "May 1, 2025", amount: "$9.99", status: "Paid" },
-                    { date: "Apr 1, 2025", amount: "$9.99", status: "Paid" },
-                    { date: "Mar 1, 2025", amount: "$9.99", status: "Paid" },
-                  ].map((invoice, i) => (
-                    <div
-                      key={i}
-                      className="flex items-center justify-between py-2 text-sm"
-                    >
+                    { date: 'May 1, 2025', amount: '$9.99', status: 'Paid' },
+                    { date: 'Apr 1, 2025', amount: '$9.99', status: 'Paid' },
+                    { date: 'Mar 1, 2025', amount: '$9.99', status: 'Paid' }
+                  ].map((invoice) => (
+                    <div key={invoice.date} className="flex items-center justify-between py-2 text-sm">
                       <span className="text-muted-foreground">{invoice.date}</span>
                       <span>{invoice.amount}</span>
                       <span className="text-tidy-success">{invoice.status}</span>

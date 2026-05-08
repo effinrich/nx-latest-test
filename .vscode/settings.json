@@ -1,5 +1,6 @@
 {
   "exportall.config.relExclusion": [
     "/libs/ui/src/index.ts"
-  ]
+  ],
+  "css.lint.unknownAtRules": "ignore"
 }

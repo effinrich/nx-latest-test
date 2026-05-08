@@ -1,65 +1,29 @@
-import type { Meta, StoryObj } from "@storybook/nextjs"
-import { Separator } from "./separator"
+import type { Meta, StoryObj } from '@storybook/react'
+import { expect, userEvent, within } from 'storybook/test'
+import { Separator } from './separator'
 
 const meta: Meta<typeof Separator> = {
-  title: "Layout/Separator",
+  title: 'Ui/Separator',
   component: Separator,
-  tags: ["autodocs"],
+  tags: [],
 }
 
 export default meta
-type Story = StoryObj<typeof meta>
 
-export const Horizontal: Story = {
-  render: () => (
-    <div className="w-[300px]">
-      <div className="space-y-1">
-        <h4 className="text-sm font-medium leading-none">Tidy Design System</h4>
-        <p className="text-sm text-muted-foreground">
-          An open-source component library.
-        </p>
-      </div>
-      <Separator className="my-4" />
-      <div className="flex h-5 items-center space-x-4 text-sm">
-        <div>Docs</div>
-        <Separator orientation="vertical" />
-        <div>Source</div>
-        <Separator orientation="vertical" />
-        <div>Support</div>
-      </div>
-    </div>
-  ),
+type Story = StoryObj<typeof Separator>
+
+/**
+ * Default Separator
+ */
+export const Default: Story = {
 }
 
-export const Vertical: Story = {
-  render: () => (
-    <div className="flex h-5 items-center space-x-4 text-sm">
-      <div>Overview</div>
-      <Separator orientation="vertical" />
-      <div>Transactions</div>
-      <Separator orientation="vertical" />
-      <div>Analytics</div>
-    </div>
-  ),
-}
-
-export const InList: Story = {
-  render: () => (
-    <div className="w-[300px] space-y-0">
-      <div className="py-3">
-        <p className="font-medium">Kitchen</p>
-        <p className="text-xs text-muted-foreground">3 rituals pending</p>
-      </div>
-      <Separator />
-      <div className="py-3">
-        <p className="font-medium">Living Room</p>
-        <p className="text-xs text-muted-foreground">1 ritual pending</p>
-      </div>
-      <Separator />
-      <div className="py-3">
-        <p className="font-medium">Bedroom</p>
-        <p className="text-xs text-muted-foreground">All clear today</p>
-      </div>
-    </div>
-  ),
+/**
+ * Interactive test
+ */
+export const Interactive: Story = {
+  play: async ({ canvasElement }) => {
+    // Verify component renders
+    await expect(canvasElement.firstElementChild).toBeInTheDocument()
+  },
 }

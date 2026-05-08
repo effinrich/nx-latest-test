@@ -2265,6 +2265,11 @@
     "type": "static"
   },
   {
+    "source": "npm:@hono/node-server",
+    "target": "npm:hono",
+    "type": "static"
+  },
+  {
     "source": "npm:@humanfs/core",
     "target": "npm:@humanfs/types",
     "type": "static"
@@ -2995,6 +3000,26 @@
     "type": "static"
   },
   {
+    "source": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
+    "target": "npm:glob@13.0.6",
+    "type": "static"
+  },
+  {
+    "source": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
+    "target": "npm:react-docgen-typescript",
+    "type": "static"
+  },
+  {
+    "source": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
+    "target": "npm:vite",
+    "type": "static"
+  },
+  {
+    "source": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
+    "target": "npm:typescript",
+    "type": "static"
+  },
+  {
     "source": "npm:@jridgewell/gen-mapping",
     "target": "npm:@jridgewell/sourcemap-codec",
     "type": "static"
@@ -3492,6 +3517,91 @@
   {
     "source": "npm:@microsoft/tsdoc-config",
     "target": "npm:resolve@1.22.12",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:@hono/node-server",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:ajv",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:ajv-formats@3.0.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:content-type",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:cors",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:cross-spawn",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:eventsource",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:eventsource-parser",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:express@5.2.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:express-rate-limit",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:hono",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:jose",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:json-schema-typed",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:pkce-challenge",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:raw-body@3.0.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:zod",
+    "type": "static"
+  },
+  {
+    "source": "npm:@modelcontextprotocol/sdk",
+    "target": "npm:zod-to-json-schema",
     "type": "static"
   },
   {
@@ -4005,17 +4115,17 @@
     "type": "static"
   },
   {
-    "source": "npm:@napi-rs/wasm-runtime@1.0.7",
+    "source": "npm:@napi-rs/wasm-runtime",
     "target": "npm:@emnapi/core",
     "type": "static"
   },
   {
-    "source": "npm:@napi-rs/wasm-runtime@1.0.7",
+    "source": "npm:@napi-rs/wasm-runtime",
     "target": "npm:@emnapi/runtime",
     "type": "static"
   },
   {
-    "source": "npm:@napi-rs/wasm-runtime@1.0.7",
+    "source": "npm:@napi-rs/wasm-runtime",
     "target": "npm:@tybys/wasm-util",
     "type": "static"
   },
@@ -5746,12 +5856,12 @@
   },
   {
     "source": "npm:@radix-ui/react-avatar",
-    "target": "npm:@radix-ui/react-context@1.1.3",
+    "target": "npm:@radix-ui/react-context",
     "type": "static"
   },
   {
     "source": "npm:@radix-ui/react-avatar",
-    "target": "npm:@radix-ui/react-primitive@2.1.4",
+    "target": "npm:@radix-ui/react-primitive",
     "type": "static"
   },
   {
@@ -5850,12 +5960,12 @@
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-context@1.1.3",
+    "source": "npm:@radix-ui/react-context",
     "target": "npm:react",
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-context@1.1.3",
+    "source": "npm:@radix-ui/react-context",
     "target": "npm:@types/react",
     "type": "static"
   },
@@ -6066,7 +6176,7 @@
   },
   {
     "source": "npm:@radix-ui/react-label",
-    "target": "npm:@radix-ui/react-primitive@2.1.4",
+    "target": "npm:@radix-ui/react-primitive",
     "type": "static"
   },
   {
@@ -6175,27 +6285,27 @@
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-primitive@2.1.4",
+    "source": "npm:@radix-ui/react-primitive",
     "target": "npm:@radix-ui/react-slot",
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-primitive@2.1.4",
+    "source": "npm:@radix-ui/react-primitive",
     "target": "npm:react",
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-primitive@2.1.4",
+    "source": "npm:@radix-ui/react-primitive",
     "target": "npm:react-dom",
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-primitive@2.1.4",
+    "source": "npm:@radix-ui/react-primitive",
     "target": "npm:@types/react",
     "type": "static"
   },
   {
-    "source": "npm:@radix-ui/react-primitive@2.1.4",
+    "source": "npm:@radix-ui/react-primitive",
     "target": "npm:@types/react-dom",
     "type": "static"
   },
@@ -6266,7 +6376,7 @@
   },
   {
     "source": "npm:@radix-ui/react-separator",
-    "target": "npm:@radix-ui/react-primitive@2.1.4",
+    "target": "npm:@radix-ui/react-primitive",
     "type": "static"
   },
   {
@@ -6771,7 +6881,7 @@
   },
   {
     "source": "npm:@rspack/binding-wasm32-wasi",
-    "target": "npm:@napi-rs/wasm-runtime@1.0.7",
+    "target": "npm:@napi-rs/wasm-runtime",
     "type": "static"
   },
   {
@@ -7007,6 +7117,26 @@
   {
     "source": "npm:@storybook/addon-docs",
     "target": "npm:ts-dedent",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/builder-vite",
+    "target": "npm:@storybook/csf-plugin",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/builder-vite",
+    "target": "npm:storybook",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/builder-vite",
+    "target": "npm:ts-dedent",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/builder-vite",
+    "target": "npm:vite",
     "type": "static"
   },
   {
@@ -7462,6 +7592,71 @@
   {
     "source": "npm:@storybook/react-dom-shim",
     "target": "npm:storybook",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:@joshwooding/vite-plugin-react-docgen-typescript",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:@rollup/pluginutils",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:@storybook/builder-vite",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:@storybook/react",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:empathic",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:magic-string",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:react",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:react-docgen@8.0.3",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:react-dom",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:resolve@1.22.12",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:storybook",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:tsconfig-paths",
+    "type": "static"
+  },
+  {
+    "source": "npm:@storybook/react-vite",
+    "target": "npm:vite",
     "type": "static"
   },
   {
@@ -9375,6 +9570,16 @@
     "type": "static"
   },
   {
+    "source": "npm:accepts@2.0.0",
+    "target": "npm:mime-types@3.0.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:accepts@2.0.0",
+    "target": "npm:negotiator@1.0.0",
+    "type": "static"
+  },
+  {
     "source": "npm:acorn-import-phases",
     "target": "npm:acorn",
     "type": "static"
@@ -9417,6 +9622,11 @@
   {
     "source": "npm:ajv-formats@3.0.1",
     "target": "npm:ajv@8.18.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:ajv-formats@3.0.1",
+    "target": "npm:ajv",
     "type": "static"
   },
   {
@@ -10260,6 +10470,51 @@
     "type": "static"
   },
   {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:bytes",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:content-type",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:debug",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:http-errors",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:iconv-lite@0.7.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:on-finished",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:qs@6.15.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:raw-body@3.0.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:body-parser@2.2.2",
+    "target": "npm:type-is@2.0.1",
+    "type": "static"
+  },
+  {
     "source": "npm:bonjour-service",
     "target": "npm:fast-deep-equal",
     "type": "static"
@@ -10842,6 +11097,16 @@
   {
     "source": "npm:core-js-compat",
     "target": "npm:browserslist",
+    "type": "static"
+  },
+  {
+    "source": "npm:cors",
+    "target": "npm:object-assign",
+    "type": "static"
+  },
+  {
+    "source": "npm:cors",
+    "target": "npm:vary",
     "type": "static"
   },
   {
@@ -13375,6 +13640,11 @@
     "type": "static"
   },
   {
+    "source": "npm:eventsource",
+    "target": "npm:eventsource-parser",
+    "type": "static"
+  },
+  {
     "source": "npm:evp_bytestokey",
     "target": "npm:md5.js",
     "type": "static"
@@ -13570,6 +13840,16 @@
     "type": "static"
   },
   {
+    "source": "npm:express-rate-limit",
+    "target": "npm:express@5.2.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express-rate-limit",
+    "target": "npm:ip-address",
+    "type": "static"
+  },
+  {
     "source": "npm:express",
     "target": "npm:accepts",
     "type": "static"
@@ -13721,6 +14001,146 @@
   },
   {
     "source": "npm:express",
+    "target": "npm:vary",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:accepts@2.0.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:body-parser@2.2.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:content-disposition@1.1.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:content-type",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:cookie",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:cookie-signature@1.2.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:debug",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:depd",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:encodeurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:escape-html",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:etag",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:finalhandler@2.1.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:fresh@2.0.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:http-errors",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:merge-descriptors@2.0.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:mime-types@3.0.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:on-finished",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:once",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:parseurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:proxy-addr",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:qs@6.15.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:range-parser",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:router",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:send@1.2.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:serve-static@2.2.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:statuses",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
+    "target": "npm:type-is@2.0.1",
+    "type": "static"
+  },
+  {
+    "source": "npm:express@5.2.1",
     "target": "npm:vary",
     "type": "static"
   },
@@ -13890,6 +14310,36 @@
     "type": "static"
   },
   {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:debug",
+    "type": "static"
+  },
+  {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:encodeurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:escape-html",
+    "type": "static"
+  },
+  {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:on-finished",
+    "type": "static"
+  },
+  {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:parseurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:finalhandler@2.1.1",
+    "target": "npm:statuses",
+    "type": "static"
+  },
+  {
     "source": "npm:find-cache-dir",
     "target": "npm:commondir",
     "type": "static"
@@ -14007,6 +14457,16 @@
   {
     "source": "npm:foreground-child",
     "target": "npm:signal-exit@4.1.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:forgekit-storybook-mcp",
+    "target": "npm:@modelcontextprotocol/sdk",
+    "type": "static"
+  },
+  {
+    "source": "npm:forgekit-storybook-mcp",
+    "target": "npm:fast-glob",
     "type": "static"
   },
   {
@@ -14302,6 +14762,21 @@
   {
     "source": "npm:glob@10.5.0",
     "target": "npm:path-scurry",
+    "type": "static"
+  },
+  {
+    "source": "npm:glob@13.0.6",
+    "target": "npm:minimatch@10.2.5",
+    "type": "static"
+  },
+  {
+    "source": "npm:glob@13.0.6",
+    "target": "npm:minipass",
+    "type": "static"
+  },
+  {
+    "source": "npm:glob@13.0.6",
+    "target": "npm:path-scurry@2.0.2",
     "type": "static"
   },
   {
@@ -14961,6 +15436,11 @@
   },
   {
     "source": "npm:iconv-lite",
+    "target": "npm:safer-buffer",
+    "type": "static"
+  },
+  {
+    "source": "npm:iconv-lite@0.7.2",
     "target": "npm:safer-buffer",
     "type": "static"
   },
@@ -17275,6 +17755,16 @@
     "type": "static"
   },
   {
+    "source": "npm:next-themes",
+    "target": "npm:react",
+    "type": "static"
+  },
+  {
+    "source": "npm:next-themes",
+    "target": "npm:react-dom",
+    "type": "static"
+  },
+  {
     "source": "npm:next",
     "target": "npm:@next/env",
     "type": "static"
@@ -18680,6 +19170,16 @@
     "type": "static"
   },
   {
+    "source": "npm:path-scurry@2.0.2",
+    "target": "npm:lru-cache@11.3.6",
+    "type": "static"
+  },
+  {
+    "source": "npm:path-scurry@2.0.2",
+    "target": "npm:minipass",
+    "type": "static"
+  },
+  {
     "source": "npm:pbkdf2",
     "target": "npm:create-hash",
     "type": "static"
@@ -19555,6 +20055,26 @@
     "type": "static"
   },
   {
+    "source": "npm:raw-body@3.0.2",
+    "target": "npm:bytes",
+    "type": "static"
+  },
+  {
+    "source": "npm:raw-body@3.0.2",
+    "target": "npm:http-errors",
+    "type": "static"
+  },
+  {
+    "source": "npm:raw-body@3.0.2",
+    "target": "npm:iconv-lite@0.7.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:raw-body@3.0.2",
+    "target": "npm:unpipe",
+    "type": "static"
+  },
+  {
     "source": "npm:react-docgen-typescript",
     "target": "npm:typescript",
     "type": "static"
@@ -19906,7 +20426,7 @@
   },
   {
     "source": "npm:recharts",
-    "target": "npm:immer@10.2.0",
+    "target": "npm:immer",
     "type": "static"
   },
   {
@@ -20490,6 +21010,31 @@
     "type": "static"
   },
   {
+    "source": "npm:router",
+    "target": "npm:debug",
+    "type": "static"
+  },
+  {
+    "source": "npm:router",
+    "target": "npm:depd",
+    "type": "static"
+  },
+  {
+    "source": "npm:router",
+    "target": "npm:is-promise",
+    "type": "static"
+  },
+  {
+    "source": "npm:router",
+    "target": "npm:parseurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:router",
+    "target": "npm:path-to-regexp@8.4.2",
+    "type": "static"
+  },
+  {
     "source": "npm:run-parallel",
     "target": "npm:queue-microtask",
     "type": "static"
@@ -20875,6 +21420,61 @@
     "type": "static"
   },
   {
+    "source": "npm:send@1.2.1",
+    "target": "npm:debug",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:encodeurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:escape-html",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:etag",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:fresh@2.0.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:http-errors",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:mime-types@3.0.2",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:ms",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:on-finished",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:range-parser",
+    "type": "static"
+  },
+  {
+    "source": "npm:send@1.2.1",
+    "target": "npm:statuses",
+    "type": "static"
+  },
+  {
     "source": "npm:serve-index",
     "target": "npm:accepts",
     "type": "static"
@@ -20927,6 +21527,26 @@
   {
     "source": "npm:serve-static",
     "target": "npm:send",
+    "type": "static"
+  },
+  {
+    "source": "npm:serve-static@2.2.1",
+    "target": "npm:encodeurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:serve-static@2.2.1",
+    "target": "npm:escape-html",
+    "type": "static"
+  },
+  {
+    "source": "npm:serve-static@2.2.1",
+    "target": "npm:parseurl",
+    "type": "static"
+  },
+  {
+    "source": "npm:serve-static@2.2.1",
+    "target": "npm:send@1.2.1",
     "type": "static"
   },
   {
@@ -22435,6 +23055,21 @@
     "type": "static"
   },
   {
+    "source": "npm:type-is@2.0.1",
+    "target": "npm:content-type",
+    "type": "static"
+  },
+  {
+    "source": "npm:type-is@2.0.1",
+    "target": "npm:media-typer@1.1.0",
+    "type": "static"
+  },
+  {
+    "source": "npm:type-is@2.0.1",
+    "target": "npm:mime-types@3.0.2",
+    "type": "static"
+  },
+  {
     "source": "npm:typed-array-buffer",
     "target": "npm:call-bound",
     "type": "static"
@@ -23897,6 +24532,11 @@
   {
     "source": "npm:yauzl",
     "target": "npm:pend",
+    "type": "static"
+  },
+  {
+    "source": "npm:zod-to-json-schema",
+    "target": "npm:zod",
     "type": "static"
   },
   {

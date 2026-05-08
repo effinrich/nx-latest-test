@@ -1,4 +1,6 @@
-import * as React from "react"
+"use client"
+
+import type * as React from 'react'
 import {
   Area,
   AreaChart as RechartsAreaChart,
@@ -10,17 +12,17 @@ import {
   Tooltip,
   XAxis,
   YAxis,
-  CartesianGrid,
-} from "recharts"
-import { cn } from "./utils/utils"
+  CartesianGrid
+} from 'recharts'
+import { cn } from './utils/utils'
 
 // Chart colors from Tidy design system
 const CHART_COLORS = {
-  primary: "hsl(var(--chart-1))",
-  secondary: "hsl(var(--chart-2))",
-  tertiary: "hsl(var(--chart-3))",
-  quaternary: "hsl(var(--chart-4))",
-  quinary: "hsl(var(--chart-5))",
+  primary: 'hsl(var(--chart-1))',
+  secondary: 'hsl(var(--chart-2))',
+  tertiary: 'hsl(var(--chart-3))',
+  quaternary: 'hsl(var(--chart-4))',
+  quinary: 'hsl(var(--chart-5))'
 }
 
 interface ChartTooltipProps {
@@ -52,7 +54,7 @@ interface ChartContainerProps extends React.HTMLAttributes<HTMLDivElement> {
 
 function ChartContainer({ children, height = 350, className, ...props }: ChartContainerProps) {
   return (
-    <div className={cn("w-full", className)} {...props}>
+    <div className={cn('w-full', className)} {...props}>
       <ResponsiveContainer width="100%" height={height}>
         {children}
       </ResponsiveContainer>
@@ -77,19 +79,17 @@ function AreaChart({
   dataKey,
   xAxisKey,
   height = 350,
-  color = "primary",
+  color = 'primary',
   showGrid = true,
   formatter,
-  className,
+  className
 }: AreaChartProps) {
   const chartColor = CHART_COLORS[color]
 
   return (
     <ChartContainer height={height} className={className}>
       <RechartsAreaChart data={data} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
-        {showGrid && (
-          <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />
-        )}
+        {showGrid && <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />}
         <XAxis
           dataKey={xAxisKey}
           stroke="hsl(var(--muted-foreground))"
@@ -111,13 +111,7 @@ function AreaChart({
             <stop offset="95%" stopColor={chartColor} stopOpacity={0} />
           </linearGradient>
         </defs>
-        <Area
-          type="monotone"
-          dataKey={dataKey}
-          stroke={chartColor}
-          strokeWidth={2}
-          fill={`url(#gradient-${color})`}
-        />
+        <Area type="monotone" dataKey={dataKey} stroke={chartColor} strokeWidth={2} fill={`url(#gradient-${color})`} />
       </RechartsAreaChart>
     </ChartContainer>
   )
@@ -140,19 +134,17 @@ function BarChart({
   dataKey,
   xAxisKey,
   height = 350,
-  color = "primary",
+  color = 'primary',
   showGrid = true,
   formatter,
-  className,
+  className
 }: BarChartProps) {
   const chartColor = CHART_COLORS[color]
 
   return (
     <ChartContainer height={height} className={className}>
       <RechartsBarChart data={data} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
-        {showGrid && (
-          <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />
-        )}
+        {showGrid && <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />}
         <XAxis
           dataKey={xAxisKey}
           stroke="hsl(var(--muted-foreground))"
@@ -191,19 +183,17 @@ function LineChart({
   dataKey,
   xAxisKey,
   height = 350,
-  colors = ["primary", "secondary"],
+  colors = ['primary', 'secondary'],
   showGrid = true,
   formatter,
-  className,
+  className
 }: LineChartProps) {
   const dataKeys = Array.isArray(dataKey) ? dataKey : [dataKey]
 
   return (
     <ChartContainer height={height} className={className}>
       <RechartsLineChart data={data} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
-        {showGrid && (
-          <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />
-        )}
+        {showGrid && <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" vertical={false} />}
         <XAxis
           dataKey={xAxisKey}
           stroke="hsl(var(--muted-foreground))"

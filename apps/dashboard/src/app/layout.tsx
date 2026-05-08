@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
-import { ThemeProvider } from "@/components/theme-provider"
-import { Sidebar } from "@/components/sidebar"
-import "./globals.css"
+import { ThemeProvider } from "../components/theme-provider"
+import { Sidebar } from "../components/sidebar"
+import "@tidy/ui/styles"
 
 export const metadata: Metadata = {
   title: "Tidy Finance | Dashboard",

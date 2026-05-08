@@ -1,0 +1,116 @@
+SERIAL DUMP (2025-12-08 03-31-50)
+
+VERSE SERIAL CHECKER
+
+================================================================================
+SYSTEM INFORMATION:
+
+  MANUFACTURER              : Micro-Star International Co., Ltd.
+  PRODUCT NAME              : MS-7E06
+  VERSION INDEX             : 3.0
+  SYSTEM SERIAL             : Default string
+  SYSTEM UUID               : 3694F250-7AD8-BE1C-50F2-9436D87A1CBE
+  FAMILY SERIAL             : Default string
+  SKU NUMBER                : Default string
+
+================================================================================
+BASEBOARD INFORMATION:
+
+  MANUFACTURER              : Micro-Star International Co., Ltd.
+  VERSION INDEX             : 3.0
+  PRODUCT NAME              : Z790 GAMING PLUS WIFI (MS-7E06)
+  SERIAL NUMBER             : 3690983414767290
+  ASSET NUMBER              : Default string
+  (CS) LOCATION             : Default string
+
+================================================================================
+CHASSIS INFORMATION:
+
+  MANUFACTURER              : QDO4365R
+  CHASSIS TYPE              : 3
+  VERSION INDEX             : 3.0
+  SERIAL NUMBER             : Default string
+  ASSET NUMBER              : Default string
+  SKU NUMBER                : Default string
+
+================================================================================
+BIOS INFORMATION:
+
+  BIOS VENDOR               : American Megatrends International, LLC.
+  BIOS VERSION              : H.80
+  RELEASE DATE              : 04/11/2025
+  (HV) HYPER-V              : Disabled
+  VIRTUALIZATION            : Enabled
+  SECURE BOOT               : Enabled
+  TPM STATUS                : Enabled
+
+================================================================================
+PROCESSOR INFORMATION:
+
+  CPU MANUFACTURER          : Intel(R) Corporation
+  PROCESSOR TYPE            : Intel(R) Core(TM) i9-14900K
+  SERIAL NUMBER             : To Be Filled By O.E.M.
+  PART NUMBER               : To Be Filled By O.E.M.
+  ASSET NUMBER              : To Be Filled By O.E.M.
+  SOCKET TYPE               : U3E1
+
+================================================================================
+DISK INFORMATION:
+
+  DISK_STORAGE_MODEL        : WDBRPG0010BNC-WRSN
+  STORAGE_QUERY_PROPERTY    : E823_8FA6_BF53_0001_001B_448B_4591_E2A0.
+  SMART_RCV_DRIVE_DATA      : 00000000
+  STORAGE_QUERY_WWN         : 65:75:69:2E:45:38:32:33:38:46:41:36:42:46:35:33:30:30:30:31:30:30:31:42:34:34:38...
+  SCSI_PASS_THROUGH         : E823_8FA6_BF53_0001_001B_448B_4591_E2A0.
+  ATA_PASS_THROUGH          : 00000000
+
+  DISK_STORAGE_MODEL        : WD_BLACK SN850X 1000GB
+  STORAGE_QUERY_PROPERTY    : E823_8FA6_BF53_0001_001B_448B_47FC_19AB.
+  SMART_RCV_DRIVE_DATA      : 00000000
+  STORAGE_QUERY_WWN         : 65:75:69:2E:45:38:32:33:38:46:41:36:42:46:35:33:30:30:30:31:30:30:31:42:34:34:38...
+  SCSI_PASS_THROUGH         : E823_8FA6_BF53_0001_001B_448B_47FC_19AB.
+  ATA_PASS_THROUGH          : 00000000
+
+================================================================================
+NETWORK INFORMATION:
+
+  MAC [CACHE1]              : 
+  MAC [CACHE2]              : 00:FF:7E:AE:0C:D6
+  MAC [CACHE3]              : 
+  MAC [CACHE4]              : E4:60:17:67:C8:43
+  MAC [CACHE5]              : E4:60:17:67:C8:44
+  MAC [CACHE6]              : E6:60:17:67:C8:43
+  MAC [KERNEL1]             : E4:60:17:67:C8:43
+
+================================================================================
+ARP INFORMATION:
+
+  INTERFACE: 192.168.68.51 --- 0x9
+
+    PHYSICAL ADDRESS        : 30-de-4b-9d-43-fd dynamic
+    PHYSICAL ADDRESS        : 01-00-5e-00-00-16 static
+    PHYSICAL ADDRESS        : 01-00-5e-00-00-fb static
+    PHYSICAL ADDRESS        : 01-00-5e-00-00-fc static
+    PHYSICAL ADDRESS        : 01-00-5e-7f-ff-fa static
+
+================================================================================
+MONITOR INFORMATION:
+
+  MANUFACTURER              : RHQ
+  MODEL NAME                : RHQ_RES3
+  MONITOR SERIAL            : 0000000000001
+  ID SERIAL NUMBER          : 00000000
+
+================================================================================
+GPU INFORMATION:
+
+  PCI DEVICE                : PCI\VEN_10DE&DEV_2702&SUBSYS_89621043&REV_A1\4&80D3828&0&0008
+  GPU NAME                  : NVIDIA GeForce RTX 4080 SUPER
+  GUID SERIAL               : GPU-6669422a-b82e-e101-f836-f854e3871464
+
+================================================================================
+TPM INFORMATION:
+
+  MD5                       : 770b7821a77cc4546eec403eee58b837
+  SHA1                      : 817d17b3d8de5f15157c15c0326842b84fc1d005
+  SHA256                    : 865b18f0e383a1fb134fa5e05fe474b8c051bfbbd65963c5fe13774337d218b2

@@ -11,12 +11,12 @@ const createJestConfig = nextJest({
 
 const config = {
   displayName: 'dashboard',
-  preset: '../jest.preset.js',
+  preset: '../../jest.preset.js',
   transform: {
     '^(?!.*\\.(js|jsx|ts|tsx|css|json)$)': '@nx/react/plugins/jest'
   },
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],
-  coverageDirectory: '../coverage/dashboard',
+  coverageDirectory: '../../coverage/dashboard',
   testEnvironment: 'jsdom'
 }
 

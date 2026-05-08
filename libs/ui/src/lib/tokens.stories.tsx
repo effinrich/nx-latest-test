@@ -237,11 +237,11 @@ export const Shadows: Story = {
           <p className="font-semibold">soft-lg</p>
           <p className="text-xs text-muted-foreground mt-1">Modals, dialogs</p>
         </div>
-        <div className="p-6 bg-gradient-to-r from-[#006b5f] to-[#14b8a6] rounded-2xl shadow-cta-glow text-center text-white">
+        <div className="p-6 bg-linear-to-r from-[#006b5f] to-[#14b8a6] rounded-2xl shadow-cta-glow text-center text-white">
           <p className="font-semibold">cta-glow ★</p>
           <p className="text-xs mt-1 opacity-90">Primary CTAs only</p>
         </div>
       </div>
     </div>
-  ),
+  )
 }

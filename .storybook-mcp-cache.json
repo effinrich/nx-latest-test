@@ -1,0 +1,69 @@
+{
+  "version": "1",
+  "components": {
+    "libs\\ui\\src\\lib\\avatar.tsx": {
+      "hash": "055108137a4ed9d3a4ea58ee2f16f023",
+      "lastSync": "2026-05-08T12:23:43.476Z"
+    },
+    "libs\\ui\\src\\lib\\badge.tsx": {
+      "hash": "b28575708e87b03136f1bfaa694c31db",
+      "lastSync": "2026-05-08T12:23:43.479Z"
+    },
+    "libs\\ui\\src\\lib\\button.tsx": {
+      "hash": "362094ed1c8359a48276a7a636b2fe56",
+      "lastSync": "2026-05-08T12:23:43.480Z"
+    },
+    "libs\\ui\\src\\lib\\card.tsx": {
+      "hash": "4ff77b69ced480cc3bcce558f5150e8b",
+      "lastSync": "2026-05-08T12:23:43.481Z"
+    },
+    "libs\\ui\\src\\lib\\chart.tsx": {
+      "hash": "6dbdf0cf67cbe903e3a8b082d71eed40",
+      "lastSync": "2026-05-08T12:23:43.482Z"
+    },
+    "libs\\ui\\src\\lib\\dialog.tsx": {
+      "hash": "18950b209ad9c41b1d8df7c6a69154d3",
+      "lastSync": "2026-05-08T12:23:43.483Z"
+    },
+    "libs\\ui\\src\\lib\\hello-server.tsx": {
+      "hash": "e64bf6c71a6cc9dfef1b9e5081464a59",
+      "lastSync": "2026-05-08T12:23:43.484Z"
+    },
+    "libs\\ui\\src\\lib\\hello-server-view.tsx": {
+      "hash": "1b14e5a332348a820c191a392a137b85",
+      "lastSync": "2026-05-08T12:23:43.486Z"
+    },
+    "libs\\ui\\src\\lib\\input.tsx": {
+      "hash": "2456e95251ebc8c100d1a29a72d71eb8",
+      "lastSync": "2026-05-08T12:23:43.487Z"
+    },
+    "libs\\ui\\src\\lib\\label.tsx": {
+      "hash": "40378d21b4a88545121eb1eac5a64026",
+      "lastSync": "2026-05-08T12:23:43.488Z"
+    },
+    "libs\\ui\\src\\lib\\separator.tsx": {
+      "hash": "4b96da9f9eb780fc0cf7d8ad94bd976e",
+      "lastSync": "2026-05-08T12:23:43.489Z"
+    },
+    "libs\\ui\\src\\lib\\stat.tsx": {
+      "hash": "9a3cf9de43f74ebc2624e28c232b21a5",
+      "lastSync": "2026-05-08T12:23:43.490Z"
+    },
+    "libs\\ui\\src\\lib\\switch.tsx": {
+      "hash": "5b72e55feb525f0fd0a4399c771f508e",
+      "lastSync": "2026-05-08T12:23:43.491Z"
+    },
+    "libs\\ui\\src\\lib\\table.tsx": {
+      "hash": "c77140dae2814702b18fbae9834739b2",
+      "lastSync": "2026-05-08T12:23:43.492Z"
+    },
+    "libs\\ui\\src\\lib\\tabs.tsx": {
+      "hash": "b4ca3381cba20e3b00e8cc7fc2a0040e",
+      "lastSync": "2026-05-08T12:23:43.493Z"
+    },
+    "libs\\ui\\src\\lib\\ui.tsx": {
+      "hash": "a9831246f73dc3c9b5c791405e403c1e",
+      "lastSync": "2026-05-08T12:23:43.494Z"
+    }
+  }
+}

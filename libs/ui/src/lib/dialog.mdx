@@ -1,0 +1,79 @@
+import { Canvas, Meta, ArgTypes } from '@storybook/blocks'
+import * as DialogStories from './dialog.stories'
+
+<Meta of={DialogStories} />
+
+# Dialog
+
+The `Dialog` component is a reusable UI element.
+
+## Usage
+
+### Basic Example
+
+<Canvas of={DialogStories.Default} />
+
+```tsx
+<Dialog>
+  Content
+</Dialog>
+```
+
+## Props
+
+<ArgTypes of={DialogStories} />
+
+This component accepts standard HTML attributes.
+
+## Accessibility
+
+The `Dialog` component follows WAI-ARIA guidelines:
+
+- Supports keyboard navigation
+- Includes proper ARIA attributes
+- Compatible with screen readers
+
+### Keyboard Interactions
+
+| Key | Description |
+|-----|-------------|
+| `Tab` | Moves focus to the component |
+| `Enter` | Activates the component |
+| `Space` | Activates the component |
+
+## Composition
+
+### With Other Components
+
+```tsx
+<div className="flex flex-col gap-4">
+  <Dialog>
+    First item
+  </Dialog>
+  <Dialog>
+    Second item
+  </Dialog>
+</div>
+```
+
+## Responsive Design
+
+Use Tailwind responsive prefixes:
+
+```tsx
+<Dialog
+  className="w-full md:w-auto"
+>
+  Responsive Dialog
+</Dialog>
+```
+
+## Best Practices
+
+1. **Accessibility**: Always provide meaningful content or aria-label
+4. **Composition**: Combine with other components using Stack or Flex for layouts
+5. **Performance**: Avoid creating new callback functions on each render
+
+## Related Components
+
+- See your design system documentation for related components
