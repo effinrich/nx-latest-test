@@ -68,107 +68,131 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": "dist/libs/ui/lib/button.d.ts",
-        "hash": "6730999639229860716"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/JEST.md",
+        "file": ".agents/skills/nx-import/references/JEST.md",
         "hash": "17388362190464741914"
       },
       {
-        "file": "dist/libs/ui/server.d.ts",
-        "hash": "14606234414453478302"
+        "file": ".github/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
       },
       {
-        "file": ".github/workflows/ci.yml",
-        "hash": "13721736943148416021"
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
       },
       {
-        "file": ".opencode/agents/ci-monitor-subagent.md",
-        "hash": "15590325861656077491"
-      },
-      {
-        "file": "dist/libs/ui/lib/chart.d.ts",
-        "hash": "10010810920540860969"
-      },
-      {
-        "file": ".cursor/hooks/state/continual-learning-index.json",
-        "hash": "8113478381169413066"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "7905537697796598757"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": "opencode.json",
-        "hash": "16592868722877903603"
-      },
-      {
-        "file": ".agents/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
+        "file": ".agents/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
       },
       {
         "file": ".opencode/skills/monitor-ci/SKILL.md",
         "hash": "8925268942706372174"
       },
       {
-        "file": ".agents/skills/nx-run-tasks/SKILL.md",
-        "hash": "6310165843200780094"
-      },
-      {
-        "file": "dist/libs/ui/README.md",
-        "hash": "12971312433074001572"
-      },
-      {
-        "file": ".opencode/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/scripts/ci-poll-decide.mjs",
-        "hash": "9697801980134089087"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
-      },
-      {
-        "file": "dist/libs/ui/server.js",
-        "hash": "3680249328265575835"
-      },
-      {
-        "file": "package.json",
-        "hash": "13474317333512161221"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/references/fix-flows.md",
-        "hash": "10043923144049437139"
-      },
-      {
-        "file": ".cursor/agents/ci-monitor-subagent.md",
-        "hash": "2785423232351903332"
-      },
-      {
-        "file": ".github/skills/nx-import/references/ESLINT.md",
-        "hash": "13530282936503679323"
-      },
-      {
-        "file": ".github/skills/nx-import/references/GRADLE.md",
-        "hash": "3571850575232446918"
+        "file": ".agents/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
       },
       {
         "file": ".opencode/skills/nx-import/references/ESLINT.md",
         "hash": "13530282936503679323"
       },
       {
-        "file": ".agents/skills/nx-plugins/SKILL.md",
+        "file": ".agents/skills/monitor-ci/references/fix-flows.md",
+        "hash": "10043923144049437139"
+      },
+      {
+        "file": ".github/skills/monitor-ci/SKILL.md",
+        "hash": "8925268942706372174"
+      },
+      {
+        "file": ".gemini/commands/monitor-ci.toml",
+        "hash": "4304691497468008862"
+      },
+      {
+        "file": ".opencode/commands/monitor-ci.md",
+        "hash": "3630956545876491923"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "8178980576928756596"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
+      },
+      {
+        "file": ".github/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": ".github/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
+      },
+      {
+        "file": ".github/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": "dist/libs/ui/README.md",
+        "hash": "12971312433074001572"
+      },
+      {
+        "file": ".codex/config.toml",
+        "hash": "5987189001162246520"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "7905537697796598757"
+      },
+      {
+        "file": ".opencode/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "9697801980134089087"
+      },
+      {
+        "file": ".opencode/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": ".agents/skills/nx-workspace/SKILL.md",
+        "hash": "12877893594506374684"
+      },
+      {
+        "file": ".gemini/settings.json",
+        "hash": "5921792102792576356"
+      },
+      {
+        "file": ".github/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": "dist/libs/ui/server.d.ts",
+        "hash": "14606234414453478302"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "5962576477075383534"
+      },
+      {
+        "file": ".cursor/hooks/state/continual-learning-index.json",
+        "hash": "8113478381169413066"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "2515235736344829863"
+      },
+      {
+        "file": ".github/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": ".github/skills/nx-plugins/SKILL.md",
         "hash": "17761452540263218782"
       },
       {
@@ -176,332 +200,240 @@
         "hash": "10066300031063478629"
       },
       {
-        "file": ".cursor/hooks/state/continual-learning.json",
-        "hash": "9953029703618737096"
-      },
-      {
-        "file": ".github/skills/nx-run-tasks/SKILL.md",
+        "file": ".opencode/skills/nx-run-tasks/SKILL.md",
         "hash": "6310165843200780094"
       },
       {
-        "file": ".prettierrc",
-        "hash": "7801070921189977069"
+        "file": "package.json",
+        "hash": "13474317333512161221"
       },
       {
-        "file": "CLAUDE.md",
-        "hash": "3693179293707062853"
+        "file": ".cursor/agents/ci-monitor-subagent.md",
+        "hash": "2785423232351903332"
       },
       {
-        "file": "dist/libs/ui/lib/label.d.ts",
-        "hash": "16684764791860170640"
+        "file": ".agents/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
       },
       {
-        "file": ".github/skills/link-workspace-packages/SKILL.md",
-        "hash": "15436383388001770446"
-      },
-      {
-        "file": ".github/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
-      },
-      {
-        "file": "dist/libs/ui/lib/table.d.ts",
-        "hash": "16470138779064126968"
-      },
-      {
-        "file": "dist/libs/ui/lib/switch.d.ts",
-        "hash": "11433177538688441182"
-      },
-      {
-        "file": ".gemini/commands/monitor-ci.toml",
-        "hash": "4304691497468008862"
-      },
-      {
-        "file": ".yarn/install-state.gz",
-        "hash": "15762848143246091996"
-      },
-      {
-        "file": ".github/agents/ci-monitor-subagent.agent.md",
-        "hash": "9330328125511211617"
-      },
-      {
-        "file": "dist/libs/ui/index.js",
-        "hash": "7992250195803999293"
-      },
-      {
-        "file": "dist/libs/ui/lib/tabs.d.ts",
-        "hash": "8435229477688132480"
-      },
-      {
-        "file": ".agents/skills/link-workspace-packages/SKILL.md",
-        "hash": "15436383388001770446"
-      },
-      {
-        "file": ".storybook-mcp-cache.json",
-        "hash": "3265426592877147960"
-      },
-      {
-        "file": ".agents/skills/monitor-ci/SKILL.md",
-        "hash": "8925268942706372174"
-      },
-      {
-        "file": ".github/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/TURBOREPO.md",
-        "hash": "16683618674426785182"
-      },
-      {
-        "file": "dist/libs/ui/lib/utils/utils.d.ts",
-        "hash": "9096815511082838764"
-      },
-      {
-        "file": "dist/libs/ui/server-CtV5FUYw.mjs",
-        "hash": "10676618261090765320"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "13245241962205624202"
-      },
-      {
-        "file": "pnpm-lock.yaml",
-        "hash": "5962576477075383534"
-      },
-      {
-        "file": ".github/skills/nx-plugins/SKILL.md",
-        "hash": "17761452540263218782"
-      },
-      {
-        "file": "tsconfig.base.json",
-        "hash": "18318658109744776233"
-      },
-      {
-        "file": ".opencode/skills/nx-import/references/GRADLE.md",
+        "file": ".github/skills/nx-import/references/GRADLE.md",
         "hash": "3571850575232446918"
-      },
-      {
-        "file": ".github/skills/nx-import/references/VITE.md",
-        "hash": "18159188461087437582"
-      },
-      {
-        "file": ".github/skills/nx-import/references/JEST.md",
-        "hash": "17388362190464741914"
       },
       {
         "file": "AGENTS.md",
         "hash": "5621973567853141162"
       },
       {
-        "file": "dist/libs/ui/lib/input.d.ts",
-        "hash": "7363413368511557629"
+        "file": ".github/prompts/monitor-ci.prompt.md",
+        "hash": "8137362928748981528"
       },
       {
-        "file": ".agents/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
+        "file": "dist/libs/ui/index.js",
+        "hash": "8723003519812441152"
       },
       {
         "file": ".opencode/skills/nx-import/references/NEXT.md",
         "hash": "10590097548337933652"
       },
       {
+        "file": "storybook-mcp.config.json",
+        "hash": "395500668185757344"
+      },
+      {
+        "file": ".opencode/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": "CLAUDE.md",
+        "hash": "3693179293707062853"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "13245241962205624202"
+      },
+      {
+        "file": "dist/libs/ui/server.js",
+        "hash": "3680249328265575835"
+      },
+      {
         "file": ".opencode/skills/monitor-ci/references/fix-flows.md",
         "hash": "10043923144049437139"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/scripts/ci-state-update.mjs",
-        "hash": "1300418153997961792"
-      },
-      {
-        "file": ".opencode/skills/monitor-ci/scripts/ci-poll-decide.mjs",
-        "hash": "9697801980134089087"
-      },
-      {
-        "file": "dist/libs/ui/lib/ui.d.ts",
-        "hash": "16530001646527221749"
-      },
-      {
-        "file": "dist/libs/ui/package.json",
-        "hash": "13069177810761078152"
-      },
-      {
-        "file": "dist/libs/ui/ui.css",
-        "hash": "3164385761052217495"
-      },
-      {
-        "file": "dist/libs/ui/index.d.ts",
-        "hash": "10004183151050392131"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "7311729156798379896"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "2515235736344829863"
-      },
-      {
-        "file": ".github/prompts/monitor-ci.prompt.md",
-        "hash": "8137362928748981528"
-      },
-      {
-        "file": ".opencode/commands/monitor-ci.md",
-        "hash": "3630956545876491923"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "6870352021923392442"
-      },
-      {
-        "file": "nx.json",
-        "hash": "6971641194508559161"
-      },
-      {
-        "file": ".codex/config.toml",
-        "hash": "5987189001162246520"
       },
       {
         "file": ".github/skills/nx-workspace/SKILL.md",
         "hash": "12877893594506374684"
       },
       {
-        "file": ".agents/skills/nx-import/references/ESLINT.md",
-        "hash": "13530282936503679323"
+        "file": ".github/workflows/ci.yml",
+        "hash": "13721736943148416021"
       },
       {
         "file": ".github/skills/nx-workspace/references/AFFECTED.md",
         "hash": "5689225252238354455"
       },
       {
-        "file": ".opencode/skills/nx-run-tasks/SKILL.md",
-        "hash": "6310165843200780094"
+        "file": ".opencode/agents/ci-monitor-subagent.md",
+        "hash": "15590325861656077491"
       },
       {
-        "file": "dist/libs/ui/lib/dialog.d.ts",
-        "hash": "14863658772042734264"
-      },
-      {
-        "file": ".github/skills/nx-import/references/NEXT.md",
-        "hash": "10590097548337933652"
-      },
-      {
-        "file": "dist/libs/ui/lib/card.d.ts",
-        "hash": "4601968657269787249"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "9430166341120122740"
-      },
-      {
-        "file": ".gemini/settings.json",
-        "hash": "5921792102792576356"
-      },
-      {
-        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
-        "hash": "9697801980134089087"
-      },
-      {
-        "file": "dist/libs/ui/lib/hello-server-view.d.ts",
-        "hash": "3505953783045308262"
-      },
-      {
-        "file": "storybook-mcp.config.json",
-        "hash": "395500668185757344"
-      },
-      {
-        "file": ".opencode/skills/nx-generate/SKILL.md",
-        "hash": "9325031674722245942"
-      },
-      {
-        "file": ".opencode/skills/nx-workspace/references/AFFECTED.md",
-        "hash": "5689225252238354455"
-      },
-      {
-        "file": "biome.json",
-        "hash": "14110904320691185171"
-      },
-      {
-        "file": "dist/libs/ui/lib/separator.d.ts",
-        "hash": "16512088933964522662"
-      },
-      {
-        "file": "dist/libs/ui/lib/badge.d.ts",
-        "hash": "15922426620552626192"
-      },
-      {
-        "file": ".opencode/skills/link-workspace-packages/SKILL.md",
+        "file": ".agents/skills/link-workspace-packages/SKILL.md",
         "hash": "15436383388001770446"
       },
       {
-        "file": "dist/libs/ui/lib/avatar.d.ts",
-        "hash": "8679752307234183532"
+        "file": "dist/libs/ui/ui.css",
+        "hash": "103286951268126309"
       },
       {
-        "file": ".claude/settings.json",
-        "hash": "4174402289047638020"
+        "file": ".github/skills/nx-import/references/JEST.md",
+        "hash": "17388362190464741914"
       },
       {
-        "file": ".agents/skills/nx-import/references/NEXT.md",
-        "hash": "10590097548337933652"
+        "file": ".prettierrc",
+        "hash": "7801070921189977069"
       },
       {
-        "file": ".agents/skills/nx-workspace/SKILL.md",
-        "hash": "12877893594506374684"
-      },
-      {
-        "file": ".agents/skills/nx-import/references/GRADLE.md",
+        "file": ".opencode/skills/nx-import/references/GRADLE.md",
         "hash": "3571850575232446918"
-      },
-      {
-        "file": ".github/skills/nx-import/SKILL.md",
-        "hash": "5320545115991037698"
-      },
-      {
-        "file": ".opencode/skills/nx-plugins/SKILL.md",
-        "hash": "17761452540263218782"
-      },
-      {
-        "file": "dist/libs/ui/lib/hello-server.d.ts",
-        "hash": "7655344120743806497"
       },
       {
         "file": ".agents/skills/monitor-ci/scripts/ci-state-update.mjs",
         "hash": "1300418153997961792"
       },
       {
-        "file": ".github/skills/monitor-ci/SKILL.md",
-        "hash": "8925268942706372174"
-      },
-      {
-        "file": ".codex/agents/ci-monitor-subagent.toml",
-        "hash": "4961875514327907746"
+        "file": ".agents/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
       },
       {
         "file": ".github/skills/monitor-ci/references/fix-flows.md",
         "hash": "10043923144049437139"
       },
       {
-        "file": ".agents/skills/nx-workspace/references/AFFECTED.md",
-        "hash": "5689225252238354455"
+        "file": ".github/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
       },
       {
-        "file": ".github/skills/monitor-ci/scripts/ci-state-update.mjs",
-        "hash": "1300418153997961792"
+        "file": ".yarn/install-state.gz",
+        "hash": "15762848143246091996"
+      },
+      {
+        "file": ".agents/skills/monitor-ci/SKILL.md",
+        "hash": "8925268942706372174"
+      },
+      {
+        "file": ".agents/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "9697801980134089087"
+      },
+      {
+        "file": "biome.json",
+        "hash": "14110904320691185171"
+      },
+      {
+        "file": ".opencode/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
       },
       {
         "file": ".opencode/skills/nx-workspace/SKILL.md",
         "hash": "12877893594506374684"
       },
       {
-        "file": "dist/libs/ui/lib/stat.d.ts",
-        "hash": "5765034991794850379"
+        "file": ".codex/agents/ci-monitor-subagent.toml",
+        "hash": "4961875514327907746"
       },
       {
-        "file": ".agents/skills/nx-import/references/JEST.md",
+        "file": "tsconfig.base.json",
+        "hash": "18318658109744776233"
+      },
+      {
+        "file": ".opencode/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": ".cursor/hooks/state/continual-learning.json",
+        "hash": "9393372091128928530"
+      },
+      {
+        "file": ".github/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "9697801980134089087"
+      },
+      {
+        "file": ".storybook-mcp-cache.json",
+        "hash": "3265426592877147960"
+      },
+      {
+        "file": "dist/libs/ui/server-CtV5FUYw.mjs",
+        "hash": "10676618261090765320"
+      },
+      {
+        "file": "dist/libs/ui/package.json",
+        "hash": "13069177810761078152"
+      },
+      {
+        "file": ".agents/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": ".agents/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
+      },
+      {
+        "file": ".github/agents/ci-monitor-subagent.agent.md",
+        "hash": "9330328125511211617"
+      },
+      {
+        "file": "nx.json",
+        "hash": "6971641194508559161"
+      },
+      {
+        "file": "opencode.json",
+        "hash": "16592868722877903603"
+      },
+      {
+        "file": ".opencode/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
+      },
+      {
+        "file": ".opencode/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "1300418153997961792"
+      },
+      {
+        "file": ".claude/settings.json",
+        "hash": "4174402289047638020"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "7311729156798379896"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "1300418153997961792"
+      },
+      {
+        "file": "dist/libs/ui/index.d.ts",
+        "hash": "53399905905234628"
+      },
+      {
+        "file": ".opencode/skills/nx-import/references/JEST.md",
         "hash": "17388362190464741914"
       },
       {
-        "file": ".prettierignore",
-        "hash": "8178980576928756596"
+        "file": ".agents/skills/nx-generate/SKILL.md",
+        "hash": "9325031674722245942"
       }
     ],
     "projectFileMap": {
@@ -680,7 +612,7 @@
         },
         {
           "file": "libs/ui/debug-storybook.log",
-          "hash": "17379516932869789269"
+          "hash": "2695703758024998236"
         },
         {
           "file": "libs/ui/jest.config.cts",
@@ -704,7 +636,7 @@
         },
         {
           "file": "libs/ui/src/lib/avatar.mdx",
-          "hash": "5980001634142170306"
+          "hash": "8638467434359392142"
         },
         {
           "file": "libs/ui/src/lib/avatar.stories.tsx",
@@ -732,7 +664,7 @@
         },
         {
           "file": "libs/ui/src/lib/badge.mdx",
-          "hash": "2854769088053033528"
+          "hash": "3847255090940540236"
         },
         {
           "file": "libs/ui/src/lib/badge.stories.tsx",
@@ -760,7 +692,7 @@
         },
         {
           "file": "libs/ui/src/lib/button.mdx",
-          "hash": "3253351504264331756"
+          "hash": "1036295591037207804"
         },
         {
           "file": "libs/ui/src/lib/button.stories.tsx",
@@ -789,7 +721,7 @@
         },
         {
           "file": "libs/ui/src/lib/card.mdx",
-          "hash": "8613941692070044481"
+          "hash": "4425369619893532412"
         },
         {
           "file": "libs/ui/src/lib/card.stories.tsx",
@@ -817,7 +749,7 @@
         },
         {
           "file": "libs/ui/src/lib/chart.mdx",
-          "hash": "1991606190899542237"
+          "hash": "12404727591651646237"
         },
         {
           "file": "libs/ui/src/lib/chart.stories.tsx",
@@ -837,7 +769,7 @@
         },
         {
           "file": "libs/ui/src/lib/chart.tsx",
-          "hash": "18220083449588289245",
+          "hash": "5786429742553264793",
           "deps": [
             "npm:react",
             "npm:recharts"
@@ -845,7 +777,7 @@
         },
         {
           "file": "libs/ui/src/lib/dialog.mdx",
-          "hash": "3030814567451938957"
+          "hash": "17374797668863810124"
         },
         {
           "file": "libs/ui/src/lib/dialog.stories.tsx",
@@ -874,7 +806,7 @@
         },
         {
           "file": "libs/ui/src/lib/hello-server-view.mdx",
-          "hash": "12288102533759785277"
+          "hash": "9923407953422567195"
         },
         {
           "file": "libs/ui/src/lib/hello-server-view.stories.tsx",
@@ -898,7 +830,7 @@
         },
         {
           "file": "libs/ui/src/lib/hello-server.mdx",
-          "hash": "4375017903604095052"
+          "hash": "15643955704600775330"
         },
         {
           "file": "libs/ui/src/lib/hello-server.stories.tsx",
@@ -922,7 +854,7 @@
         },
         {
           "file": "libs/ui/src/lib/input.mdx",
-          "hash": "5207593595618134304"
+          "hash": "14644587223931896746"
         },
         {
           "file": "libs/ui/src/lib/input.stories.tsx",
@@ -949,7 +881,7 @@
         },
         {
           "file": "libs/ui/src/lib/label.mdx",
-          "hash": "1005022911509086313"
+          "hash": "8523982683060956630"
         },
         {
           "file": "libs/ui/src/lib/label.stories.tsx",
@@ -978,7 +910,7 @@
         },
         {
           "file": "libs/ui/src/lib/separator.mdx",
-          "hash": "11333924841878377927"
+          "hash": "12938021150552167352"
         },
         {
           "file": "libs/ui/src/lib/separator.stories.tsx",
@@ -1006,7 +938,7 @@
         },
         {
           "file": "libs/ui/src/lib/stat.mdx",
-          "hash": "1597834929229110063"
+          "hash": "7381728847174052736"
         },
         {
           "file": "libs/ui/src/lib/stat.stories.tsx",
@@ -1035,7 +967,7 @@
         },
         {
           "file": "libs/ui/src/lib/switch.mdx",
-          "hash": "10786298379410004534"
+          "hash": "16361546275429788549"
         },
         {
           "file": "libs/ui/src/lib/switch.stories.tsx",
@@ -1063,7 +995,7 @@
         },
         {
           "file": "libs/ui/src/lib/table.mdx",
-          "hash": "18383013444784786282"
+          "hash": "11038463020930924234"
         },
         {
           "file": "libs/ui/src/lib/table.stories.tsx",
@@ -1090,7 +1022,7 @@
         },
         {
           "file": "libs/ui/src/lib/tabs.mdx",
-          "hash": "9500900055831651540"
+          "hash": "7406853882522831548"
         },
         {
           "file": "libs/ui/src/lib/tabs.stories.tsx",
@@ -1125,7 +1057,7 @@
         },
         {
           "file": "libs/ui/src/lib/ui.mdx",
-          "hash": "13309998506817943511"
+          "hash": "4289263412255929070"
         },
         {
           "file": "libs/ui/src/lib/ui.spec.tsx",

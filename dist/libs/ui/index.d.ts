@@ -14,5 +14,4 @@ export * from './lib/table';
 export * from './lib/tabs';
 export * from './lib/utils/utils';
 export * from './styles/tokens-theme.css';
-export * from './styles/globals.module.css';
 export * from './styles/globals.css';

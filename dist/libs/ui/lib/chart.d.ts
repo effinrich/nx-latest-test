@@ -1,4 +1,4 @@
-import * as React from "react";
+import type * as React from 'react';
 declare const CHART_COLORS: {
     primary: string;
     secondary: string;
@@ -32,7 +32,7 @@ interface AreaChartProps {
     formatter?: (value: number) => string;
     className?: string;
 }
-declare function AreaChart({ data, dataKey, xAxisKey, height, color, showGrid, formatter, className, }: AreaChartProps): import("react/jsx-runtime").JSX.Element;
+declare function AreaChart({ data, dataKey, xAxisKey, height, color, showGrid, formatter, className }: AreaChartProps): import("react/jsx-runtime").JSX.Element;
 interface BarChartProps {
     data: Array<Record<string, unknown>>;
     dataKey: string;
@@ -43,7 +43,7 @@ interface BarChartProps {
     formatter?: (value: number) => string;
     className?: string;
 }
-declare function BarChart({ data, dataKey, xAxisKey, height, color, showGrid, formatter, className, }: BarChartProps): import("react/jsx-runtime").JSX.Element;
+declare function BarChart({ data, dataKey, xAxisKey, height, color, showGrid, formatter, className }: BarChartProps): import("react/jsx-runtime").JSX.Element;
 interface LineChartProps {
     data: Array<Record<string, unknown>>;
     dataKey: string | string[];
@@ -54,5 +54,6 @@ interface LineChartProps {
     formatter?: (value: number) => string;
     className?: string;
 }
-declare function LineChart({ data, dataKey, xAxisKey, height, colors, showGrid, formatter, className, }: LineChartProps): import("react/jsx-runtime").JSX.Element;
-export { AreaChart, BarChart, LineChart, ChartContainer, ChartTooltip, CHART_COLORS };
+declare function LineChart({ data, dataKey, xAxisKey, height, colors, showGrid, formatter, className }: LineChartProps): import("react/jsx-runtime").JSX.Element;
+declare function Chart(): import("react/jsx-runtime").JSX.Element;
+export { AreaChart, BarChart, LineChart, Chart, ChartContainer, ChartTooltip, CHART_COLORS };

@@ -225,4 +225,24 @@ function LineChart({
   )
 }
 
-export { AreaChart, BarChart, LineChart, ChartContainer, ChartTooltip, CHART_COLORS }
+const demoChartData = [
+  { label: 'A', value: 24 },
+  { label: 'B', value: 18 },
+  { label: 'C', value: 32 },
+  { label: 'D', value: 29 }
+]
+
+function Chart() {
+  return (
+    <AreaChart
+      data={demoChartData}
+      dataKey="value"
+      xAxisKey="label"
+      height={240}
+      color="primary"
+      showGrid
+    />
+  )
+}
+
+export { AreaChart, BarChart, LineChart, Chart, ChartContainer, ChartTooltip, CHART_COLORS }
