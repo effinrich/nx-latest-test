@@ -60,7 +60,7 @@ const preview: Preview = {
       return (
         <div className={isDark ? 'dark' : ''} lang="en">
           <div className="bg-background font-sans text-foreground antialiased">
-            <div className="min-h-screen w-full p-4">
+            <div className="w-full p-4">
               <Story />
             </div>
           </div>
