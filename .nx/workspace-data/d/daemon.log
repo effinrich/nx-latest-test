@@ -47231,3 +47231,11 @@ Time taken for 'build typescript dependencies' 0.014900000765919685ms
 DEBUG nx::native::telemetry::service: Sent 1 events: [@nx/storybook/plugin:createDependencies]
 [NX v22.7.1 Daemon Server] - 2026-05-08T13:42:40.333Z - Closed a connection. Number of open connections: 3
 DEBUG nx::native::telemetry::service: Sent 2 events: [@nx/vite/plugin:createDependencies, nx/js/dependencies-and-lockfile:createDe]
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.280Z - Closed a connection. Number of open connections: 2
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.280Z - Closed a connection. Number of open connections: 1
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.280Z - Closed a connection. Number of open connections: 0
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.280Z - [WATCHER]: Stopping the watcher for D:\documents-from-c\GitHub\nx-latest-test (sources)
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.281Z - [WATCHER]: Stopping the watcher for D:\documents-from-c\GitHub\nx-latest-test (outputs)
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.282Z - [LATEST-NX]: Cleaning up latest Nx installation from C:\Users\Rich\AppData\Local\Temp\tmp-67312-MspTy30OxJ5W
+[NX v22.7.1 Daemon Server] - 2026-05-08T16:42:40.282Z - Server stopped because: "10800000ms of inactivity"
+Failed to flush telemetry: Telemetry channel closed
